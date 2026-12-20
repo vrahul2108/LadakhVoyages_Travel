@@ -1,0 +1,47 @@
+{
+  "_about": "Reference data. Prices come from 'Rate List of Taxis For The Financial Year 2025-2026' (scanned card, 5 car types) and 'Ladakh Maxi-Cab Operators Co-operative Ltd. Rate list for 12 seater 2025-2026'. Seat counts are NOT printed on either card: they are standard passenger capacities, used only to suggest how many vehicles a group needs. Confirm them with Gonay Travels.",
+  "vehicle_types": [
+    {"code": "fortuner", "name": "Fortuner (Luxury Car)",       "seats": 6,  "rate_card": "Taxi rate list 2025-26"},
+    {"code": "crysta",   "name": "Innova Crysta / Scorpio-N",   "seats": 6,  "rate_card": "Taxi rate list 2025-26"},
+    {"code": "innova",   "name": "Innova / Aria / XUV",         "seats": 6,  "rate_card": "Taxi rate list 2025-26"},
+    {"code": "xylo",     "name": "Xylo / Scorpio / Ertiga",     "seats": 6,  "rate_card": "Taxi rate list 2025-26"},
+    {"code": "eeco",     "name": "Eeco / Van",                  "seats": 4,  "rate_card": "Taxi rate list 2025-26"},
+    {"code": "tempo",    "name": "Tempo Traveller", "seats": 12, "rate_card": "Ladakh Maxi-Cab Operators 12-seater rate list 2025-26"}
+  ],
+  "extra_charges": {
+    "_about": "Charged when the vehicle is used beyond the days/route printed for a trip.",
+    "fortuner": [["full_day", "Full day (8 hours)", 4122, "per day"], ["half_day", "Half day (4 hours)", 2060, "per half day"], ["waiting", "Waiting charge (first hour free)", 380, "per hour"], ["extra_entry", "Extra entry off the planned route (up to 8 km)", 345, "per entry"], ["night_halt", "Night halt", 385, "per night"]],
+    "crysta":   [["full_day", "Full day (8 hours)", 3747, "per day"], ["half_day", "Half day (4 hours)", 1873, "per half day"], ["waiting", "Waiting charge (first hour free)", 345, "per hour"], ["extra_entry", "Extra entry off the planned route (up to 8 km)", 345, "per entry"], ["night_halt", "Night halt", 385, "per night"]],
+    "innova":   [["full_day", "Full day (8 hours)", 3407, "per day"], ["half_day", "Half day (4 hours)", 1703, "per half day"], ["waiting", "Waiting charge (first hour free)", 345, "per hour"], ["extra_entry", "Extra entry off the planned route (up to 8 km)", 345, "per entry"], ["night_halt", "Night halt", 385, "per night"]],
+    "xylo":     [["full_day", "Full day (8 hours)", 3237, "per day"], ["half_day", "Half day (4 hours)", 1618, "per half day"], ["waiting", "Waiting charge (first hour free)", 345, "per hour"], ["extra_entry", "Extra entry off the planned route (up to 8 km)", 345, "per entry"], ["night_halt", "Night halt", 385, "per night"]],
+    "eeco":     [["full_day", "Full day (8 hours)", 2935, "per day"], ["half_day", "Half day (4 hours)", 1470, "per half day"], ["waiting", "Waiting charge (first hour free)", 345, "per hour"], ["extra_entry", "Extra entry off the planned route (up to 8 km)", 345, "per entry"], ["night_halt", "Night halt", 385, "per night"]],
+    "tempo":    [["full_day", "Full day (8 hours)", 3872, "per day"], ["half_day", "Half day (4 hours)", 1936, "per half day"], ["waiting", "Waiting charge", 424, "per hour"], ["extra_entry", "Extra entry off the planned route (up to 8 km)", 495, "per entry"], ["night_halt", "Night halt", 598, "per night"], ["per_km", "Rate per km", 38, "per km"]]
+  },
+  "route_categories": [
+    {"code": "airport-transfers",          "name": "Airport Transfers",                     "description": "Leh airport pickup / drop."},
+    {"code": "around-leh",                 "name": "Around Leh Town",                       "description": "Short point-to-point rides inside Leh."},
+    {"code": "leh-sightseeing",            "name": "Leh Sightseeing",                       "description": "Half/full day sightseeing combinations around Leh (Shanti Stupa, Leh Palace, Shey, Thiksay, Hemis, Stok ...)."},
+    {"code": "sham",                       "name": "Sham Route (Western Ladakh)",           "description": "Destinations west of Leh towards Lamayuru, Kargil and Batalik."},
+    {"code": "sham-sightseeing",           "name": "Sham Sightseeing (Western Ladakh)",     "description": "Combined trips: Alchi, Likir, Lamayuru, Magnetic Hill, Sangam, Dah-Beema ..."},
+    {"code": "eastern-ladakh",             "name": "Eastern Ladakh (Stok / Changthang)",    "description": "Changla, Pangong, Chushul, Hanle, Nyoma, Tso Moriri side and villages east of Leh."},
+    {"code": "eastern-ladakh-sightseeing", "name": "Eastern Ladakh Sightseeing",            "description": "Tso Moriri / Tsokar circuits and Manali-side drops through Changthang."},
+    {"code": "nubra",                      "name": "Nubra Valley Route",                    "description": "Destinations in Nubra Valley from Leh via Khardung La."},
+    {"code": "nubra-sightseeing",          "name": "Nubra Valley Sightseeing",              "description": "Diskit, Hunder, Turtuk, Sumoor, Panamik and Nubra-Pangong circuits."},
+    {"code": "within-nubra",               "name": "Within Nubra Valley (from Diskit)",     "description": "Local rides starting at Diskit."},
+    {"code": "multi-day-circuits",         "name": "Multi-day Circuits",                    "description": "5-7 day Nubra - Pangong - Hanle - Tso Moriri circuits from Leh."},
+    {"code": "add-ons",                    "name": "Add-ons & Deductions",                  "description": "Add or remove a stop on a multi-day circuit."},
+    {"code": "leh-manali",                 "name": "Leh - Manali Route",                    "description": "Manali highway destinations and Leh-Manali transfers."},
+    {"code": "leh-srinagar",               "name": "Leh - Srinagar Route",                  "description": "Kargil, Drass, Sonamarg, Srinagar and Jammu."}
+  ],
+  "travel_notes": [
+    ["itinerary_flexible", "All itineraries are suggested plans and may be adjusted according to weather, road openings, permits, local regulations and operational conditions."],
+    ["acclimatization", "Allow at least 48 hours for acclimatization after flying into Leh. Avoid strenuous activity during the initial rest period."],
+    ["remote_permits", "Remote routes such as Hanle and Chushul require confirmation of access and permissions before travel."],
+    ["manali_seasonal", "The Manali-Leh highway is seasonal. The route and overnight stops should be confirmed against current road conditions."],
+    ["safety_changes", "High-altitude travel requires flexibility. The driver or local operator may modify the route for passenger safety."],
+    ["rate_validity", "Vehicle rates are from the Leh taxi union rate lists for financial year 2025-26."],
+    ["advance", "50% of the billed amount should be deposited in advance for long routes like Manali, Srinagar and other long routes of Leh."],
+    ["extra_usage", "If the vehicle is used for more days than specified for a destination, full day / half day, waiting and night halt charges apply as per the rate card."],
+    ["estimate_scope", "The price shown on the website is the estimated vehicle (transport) cost calculated from the rate card. Hotels, camps, permits and entry fees are not included and will be quoted by our team."]
+  ]
+}

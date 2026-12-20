@@ -1,0 +1,17 @@
+# Optional: run PostgreSQL in Docker instead of installing it.
+#   docker compose up -d
+services:
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ladakh
+      POSTGRES_PASSWORD: ladakh
+      POSTGRES_DB: ladakh_voyages
+    ports:
+      - "5433:5432"
+    volumes:
+      - ladakh_pgdata:/var/lib/postgresql/data
+
+volumes:
+  ladakh_pgdata:

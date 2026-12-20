@@ -1,0 +1,401 @@
+code,category,name,duration_days,is_adjustment,fortuner_drop,fortuner_return,crysta_drop,crysta_return,innova_drop,innova_return,xylo_drop,xylo_return,eeco_drop,eeco_return,tempo_drop,tempo_return,sources
+sham-henaskot,sham,Henaskot,1,,7955,9877,7232,8979,6574,8163,6245,7754,5663,7031,9071,11263,taxi_card_2025_26 p2; maxicab_12_seater_2025_26 sno 24
+sham-indian-oil-phyang,sham,Indian Oil Phyang,1,,978,1272,889,1156,808,1051,767,998,696,905,1103,1432,taxi_card_2025_26 p2; maxicab_12_seater_2025_26 sno 25
+sham-kanji,sham,Kanji,1,,8224,11331,7476,10301,6796,9365,6456,8896,5854,8068,9379,12924,taxi_card_2025_26 p2; maxicab_12_seater_2025_26 sno 26
+sham-khaltse,sham,Khaltse,1,,5025,6532,4568,5938,4153,5398,3945,5128,3578,4651,5731,7449,taxi_card_2025_26 p2; maxicab_12_seater_2025_26 sno 27
+sham-lingshat-gonpa,sham,Lingshat Gonpa,1,,12717,16976,11561,15433,10510,14033,9984,13331,8986,11998,14247,17413,taxi_card_2025_26 p2; maxicab_12_seater_2025_26 sno 28
+sham-lamayuru,sham,Lamayuru,1,,6333,8187,5757,7443,5233,6767,4971,6428,4508,5829,7136,8629,taxi_card_2025_26 p2; maxicab_12_seater_2025_26 sno 29
+sham-likir,sham,Likir,1,,2762,3590,2511,3264,2283,2967,2168,2818,1967,2558,3114,4046,taxi_card_2025_26 p2; maxicab_12_seater_2025_26 sno 30
+sham-magnetic-point,sham,Magnetic Point,1,,1583,2122,1439,1929,1309,1754,1243,1666,1127,1513,1785,2362,taxi_card_2025_26 p2; maxicab_12_seater_2025_26 sno 31
+sham-mangu,sham,Mangu,1,,3949,5129,3590,4663,3263,4239,3099,4027,2811,3653,4450,5780,taxi_card_2025_26 p2 (xylo return printed 40278 - typo); maxicab_12_seater_2025_26 sno 32
+sham-mulbek,sham,Mulbek,1,,9286,12001,8442,10910,7674,9918,7290,9422,6612,8595,10464,13606,taxi_card_2025_26 p2; maxicab_12_seater_2025_26 sno 33
+sham-markha,sham,Markha,1,,7255,9673,6595,8794,5935,7940,5638,7518,5356,7142,,,taxi_card_2025_26 p2
+sham-ney,sham,Ney,1,,2508,3265,2280,2968,2073,2698,1969,2563,1786,2325,2827,3681,taxi_card_2025_26 p2; maxicab_12_seater_2025_26 sno 34
+sham-niymo,sham,Niymo,1,,1810,2353,1645,2139,1496,1944,1421,1846,1288,1673,2039,2651,taxi_card_2025_26 p2; maxicab_12_seater_2025_26 sno 35
+sham-nurla,sham,Nurla,1,,4517,5872,4106,5338,3733,4853,3546,4610,3216,4181,5090,6618,taxi_card_2025_26 p2; maxicab_12_seater_2025_26 sno 36
+sham-pathar-sahib,sham,Pathar Sahib,1,,1417,1840,1288,1673,1171,1521,1112,1444,1009,1311,1597,2072,taxi_card_2025_26 p2; maxicab_12_seater_2025_26 sno 37
+sham-phey-rafting-point,sham,Phey Rafting Point,1,,750,977,682,888,620,807,589,776,536,695,775,1099,taxi_card_2025_26 p2; maxicab_12_seater_2025_26 sno 38
+sham-phey-village,sham,Phey Village,1,,802,1043,729,948,663,862,629,818,572,742,903,1177,taxi_card_2025_26 p2; maxicab_12_seater_2025_26 sno 39
+sham-phokarzong,sham,Phokarzong,1,,11097,14427,10088,13115,9171,11922,8712,11325,7900,10273,12505,16258,taxi_card_2025_26 p2; maxicab_12_seater_2025_26 sno 40
+sham-photo-la,sham,Photo La,1,,,9055,,8232,,7484,,7109,,6447,,9900,taxi_card_2025_26 p2; maxicab_12_seater_2025_26 sno 45
+sham-phyang-gonpa,sham,Phyang Gonpa,1,,1253,1629,1139,1481,1036,1346,984,1278,893,1159,1296,1836,taxi_card_2025_26 p2; maxicab_12_seater_2025_26 sno 41
+sham-phyang-morubuk,sham,Phyang Morubuk,1,,1771,2306,1610,2096,1464,1906,1390,1810,1262,1641,1996,2477,taxi_card_2025_26 p2; maxicab_12_seater_2025_26 sno 42
+sham-phyang-tcp,sham,Phyang TCP,1,,758,986,689,896,627,815,595,774,539,702,852,1111,taxi_card_2025_26 p2; maxicab_12_seater_2025_26 sno 43
+sham-phyang-tsakma,sham,Phyang Tsakma,1,,1284,1665,1167,1514,1061,1377,1007,1308,915,1164,1446,1723,taxi_card_2025_26 p2; maxicab_12_seater_2025_26 sno 44
+sham-rezong,sham,Rezong,1,,4213,5475,3830,4977,3482,4525,3307,4298,3000,3897,4749,6171,taxi_card_2025_26 p2; maxicab_12_seater_2025_26 sno 46
+sham-rumbak-jingchen-via-choglamsar-bridge,sham,Rumbak-Jingchen via Choglamsar Bridge,1,,3427,4456,3115,4051,2832,3682,2690,3497,2441,3172,3660,5024,taxi_card_2025_26 p2; maxicab_12_seater_2025_26 sno 48
+sham-rumbak-jingchen-via-spituk-bridge,sham,Rumbak-Jingchen via Spituk Bridge,1,,2705,3519,2459,3199,2236,2908,2124,2762,1891,2457,2900,3681,taxi_card_2025_26 p2; maxicab_12_seater_2025_26 sno 49
+sham-saspol,sham,Saspol,1,,3014,3920,2740,3564,2491,3240,2366,3078,2147,2792,3397,4418,taxi_card_2025_26 p2; maxicab_12_seater_2025_26 sno 50
+sham-saspochey,sham,Saspochey,1,,3744,4864,3404,4422,3095,4020,2940,3819,2665,3463,4220,5482,taxi_card_2025_26 p3; maxicab_12_seater_2025_26 sno 51
+sham-scorpochey,sham,Scorpochey,1,,2618,3940,2380,3582,2163,3257,2054,3094,1863,2805,2949,4443,taxi_card_2025_26 p3; maxicab_12_seater_2025_26 sno 55
+sham-secmol-center-phey,sham,Secmol Center Phey,1,,960,1335,873,1214,794,1104,754,1048,682,948,1836,2029,taxi_card_2025_26 p3; maxicab_12_seater_2025_26 sno 56
+sham-skindiyang,sham,Skindiyang,1,,5720,7150,5200,6500,4680,5850,4445,5557,4223,5789,7116,9251,taxi_card_2025_26 p3; maxicab_12_seater_2025_26 sno 57
+sham-skurbuchan,sham,Skurbuchan,1,,6378,8231,5798,7483,5271,6803,5007,6462,4540,5861,7187,9277,taxi_card_2025_26 p3; maxicab_12_seater_2025_26 sno 58
+sham-skyu-kaya,sham,Skyu-Kaya,1,,4593,6126,4175,5569,3796,5063,3606,4810,3245,4329,,,taxi_card_2025_26 p3
+sham-spituk-bagh,sham,Spituk Bagh,1,,575,749,523,681,476,619,452,588,411,533,649,774,taxi_card_2025_26 p3; maxicab_12_seater_2025_26 sno 59
+sham-spituk-gonpa,sham,Spituk Gonpa,1,,498,653,453,594,412,540,391,513,355,465,561,734,taxi_card_2025_26 p3; maxicab_12_seater_2025_26 sno 60
+sham-skue,sham,Skue,1,,5118,6824,4653,6204,4187,5583,3978,5304,3779,5039,,,taxi_card_2025_26 p3
+sham-sara,sham,Sara,1,,5811,7748,5283,7044,4754,6339,4516,6022,4290,5721,,,taxi_card_2025_26 p3
+sham-taru,sham,Taru,1,,1467,1909,1334,1735,1213,1577,1152,1498,1045,1361,1519,2150,taxi_card_2025_26 p3; maxicab_12_seater_2025_26 sno 61
+sham-temisgam,sham,Temisgam,1,,4624,6014,4204,5467,3822,4970,3630,4721,3293,4282,5259,6857,taxi_card_2025_26 p3; maxicab_12_seater_2025_26 sno 62
+sham-temisgam-aang,sham,Temisgam-Aang,1,,5234,6804,4758,6185,4326,5623,4109,5341,3726,4844,5969,7758,taxi_card_2025_26 p3; maxicab_12_seater_2025_26 sno 63
+sham-tia,sham,Tia,1,,4925,6402,4477,5820,4070,5291,3866,5026,3508,4558,5969,7758,taxi_card_2025_26 p3; maxicab_12_seater_2025_26 sno 64
+sham-tsogsti,sham,Tsogsti,1,,2298,3337,2089,3034,1899,2758,1804,2620,1636,2377,2592,3761,taxi_card_2025_26 p3; maxicab_12_seater_2025_26 sno 65
+sham-ulley-village,sham,Ulley Village,1,,4758,6195,4325,5632,3932,5120,3735,4864,3388,4411,4867,6305,taxi_card_2025_26 p3; maxicab_12_seater_2025_26 sno 66
+sham-ulley-tokpo,sham,Ulley Tokpo,1,,3665,4767,3332,4334,3029,3940,2877,3743,2601,3395,3801,5372,taxi_card_2025_26 p3; maxicab_12_seater_2025_26 sno 67
+sham-umla,sham,Umla,1,,1758,2283,1598,2075,1453,1886,1380,1791,1252,1626,1981,2572,taxi_card_2025_26 p3; maxicab_12_seater_2025_26 sno 68
+sham-umlung-via-alchi,sham,Umlung via Alchi,1,,4076,5353,3705,4866,3368,4424,3199,4202,2902,3811,4591,6032,taxi_card_2025_26 p3; maxicab_12_seater_2025_26 sno 69
+sham-ursi,sham,Ursi,1,,7905,10309,7186,9372,6532,8520,6205,8094,5630,7340,7482,11618,taxi_card_2025_26 p3; maxicab_12_seater_2025_26 sno 70
+sham-wanla,sham,Wanla,1,,6290,8174,5718,7431,5198,6756,4938,6418,4478,5821,7172,9322,taxi_card_2025_26 p3; maxicab_12_seater_2025_26 sno 71
+sham-yangthang,sham,Yangthang,1,,4162,5490,3784,4991,3440,4538,3268,4311,3006,3908,4757,6187,taxi_card_2025_26 p3; maxicab_12_seater_2025_26 sno 72
+eastern-ladakh-changla,eastern-ladakh,Changla,1,,,6486,,5896,,5360,,5092,,4618,,6702,taxi_card_2025_26 p1; maxicab_12_seater_2025_26 sno 143
+eastern-ladakh-changla-zingral,eastern-ladakh,Changla Zingral,1,,,5268,,4789,,4353,,4135,,3750,,5935,taxi_card_2025_26 p1; maxicab_12_seater_2025_26 sno 144
+eastern-ladakh-chuchot-palam,eastern-ladakh,Chuchot-Palam,1,,732,890,665,809,605,735,574,698,520,632,,,taxi_card_2025_26 p1
+eastern-ladakh-chemday,eastern-ladakh,Chemday,1,,2279,2967,2072,2697,1884,2451,1789,2328,1622,2111,2570,3368,taxi_card_2025_26 p1; maxicab_12_seater_2025_26 sno 145
+eastern-ladakh-chuchot-shamma,eastern-ladakh,Chuchot Shamma,1,,876,1169,796,1063,723,966,686,917,613,826,1001,1330,taxi_card_2025_26 p1; maxicab_12_seater_2025_26 sno 146
+eastern-ladakh-chuchot-yokma,eastern-ladakh,Chuchot Yokma,1,,802,1097,729,997,663,906,629,860,543,768,927,1257,taxi_card_2025_26 p1; maxicab_12_seater_2025_26 sno 148
+eastern-ladakh-chuchot-gongma,eastern-ladakh,Chuchot Gongma,1,,978,1272,889,1156,808,1051,767,998,696,905,1103,1432,taxi_card_2025_26 p1; maxicab_12_seater_2025_26 sno 147
+eastern-ladakh-chumathang,eastern-ladakh,Chumathang,1,,8152,10599,7411,9635,6737,8759,6400,8321,5802,7545,9186,11944,taxi_card_2025_26 p1; maxicab_12_seater_2025_26 sno 149
+eastern-ladakh-chumur,eastern-ladakh,Chumur,1,,18484,22743,16804,20675,15277,18796,14513,17856,13160,16192,21129,23879,taxi_card_2025_26 p1; maxicab_12_seater_2025_26 sno 150
+eastern-ladakh-chushul-in-2-days-pangong-via-nyoma,eastern-ladakh,"Chushul in 2 days, Pangong via Nyoma",2,,,23525,,21386,,19442,,18469,,16750,,24303,taxi_card_2025_26 p1; maxicab_12_seater_2025_26 sno 151
+eastern-ladakh-chushul-via-tangtse-in-1-day,eastern-ladakh,Chushul via Tangtse in 1 day,1,,13862,18026,12602,16387,11456,14897,10883,14152,9869,12835,14321,18026,taxi_card_2025_26 p1; maxicab_12_seater_2025_26 sno 152
+eastern-ladakh-chushul-via-tangtse-in-2-days,eastern-ladakh,Chushul via Tangtse in 2 days,2,,,21711,,19737,,17943,,17046,,15457,,22428,taxi_card_2025_26 p1; maxicab_12_seater_2025_26 sno 153
+eastern-ladakh-demjok,eastern-ladakh,Demjok,1,,21518,27972,19562,25429,17784,23118,16895,21962,15318,19915,22495,28976,taxi_card_2025_26 p1; maxicab_12_seater_2025_26 sno 154
+eastern-ladakh-digger-via-warila,eastern-ladakh,Digger via Warila,1,,8962,11677,8147,10615,7406,9650,7036,9167,6380,8444,10099,13157,taxi_card_2025_26 p1; maxicab_12_seater_2025_26 sno 271
+eastern-ladakh-durbuk,eastern-ladakh,Durbuk,1,,8229,10187,7481,9261,6801,8419,6461,7998,5860,7252,9273,11480,taxi_card_2025_26 p1; maxicab_12_seater_2025_26 sno 155
+eastern-ladakh-hanle,eastern-ladakh,Hanle,1,,17713,22743,16103,20675,14639,18796,13907,17856,13160,16192,20830,25630,taxi_card_2025_26 p1; maxicab_12_seater_2025_26 sno 156
+eastern-ladakh-hemis,eastern-ladakh,Hemis,1,,2081,3024,1892,2749,1720,2499,1634,2374,1482,2153,2345,3407,taxi_card_2025_26 p1; maxicab_12_seater_2025_26 sno 157
+eastern-ladakh-himya,eastern-ladakh,Himya,1,,4222,5491,3838,4992,3489,4539,3314,4312,3005,3819,4757,6188,taxi_card_2025_26 p1; maxicab_12_seater_2025_26 sno 158
+eastern-ladakh-igoo,eastern-ladakh,Igoo,1,,3033,3940,2757,3582,2506,3257,2381,3094,2160,2805,3419,4443,taxi_card_2025_26 p1; maxicab_12_seater_2025_26 sno 159
+eastern-ladakh-igoo-khaspang,eastern-ladakh,Igoo-Khaspang,1,,4051,5268,3683,4789,3348,4354,3181,4136,2884,3750,4456,5935,taxi_card_2025_26 p1; maxicab_12_seater_2025_26 sno 160
+eastern-ladakh-stakna,eastern-ladakh,Stakna,1,,1684,2191,1531,1992,1391,1811,1321,1720,1199,1558,1896,2468,taxi_card_2025_26 p6; maxicab_12_seater_2025_26 sno 186
+eastern-ladakh-stakmo,eastern-ladakh,Stakmo,1,,1261,1640,1146,1491,1042,1355,999,1287,898,1167,1302,1847,taxi_card_2025_26 p6; maxicab_12_seater_2025_26 sno 187
+eastern-ladakh-stok-palace,eastern-ladakh,Stok Palace,1,,931,1209,846,1099,769,999,730,949,663,859,1047,1360,taxi_card_2025_26 p6; maxicab_12_seater_2025_26 sno 188
+eastern-ladakh-stok-trekking-point,eastern-ladakh,Stok Trekking Point,1,,1350,1757,1227,1597,1115,1452,1059,1379,961,1252,1520,1978,taxi_card_2025_26 p6; maxicab_12_seater_2025_26 sno 192
+eastern-ladakh-tegar,eastern-ladakh,Tegar,1,,2872,3733,2611,3394,2374,3085,2255,2931,2046,2659,,,taxi_card_2025_26 p6
+eastern-ladakh-takthok,eastern-ladakh,Takthok,1,,2616,3400,2378,3091,2161,2810,2053,2670,1862,2421,3237,3832,taxi_card_2025_26 p6; maxicab_12_seater_2025_26 sno 193
+eastern-ladakh-tangtse,eastern-ladakh,Tangtse,1,,9132,10871,8302,9883,7547,8985,7170,8536,6500,7739,10279,12305,taxi_card_2025_26 p6; maxicab_12_seater_2025_26 sno 194
+eastern-ladakh-tangyar-via-wari-la,eastern-ladakh,Tangyar via Wari-la,1,,8224,10693,7476,9721,6797,8837,6457,8395,5854,7614,9266,12052,taxi_card_2025_26 p6; maxicab_12_seater_2025_26 sno 195
+eastern-ladakh-thiksay,eastern-ladakh,Thiksay,1,,1085,1408,986,1280,896,1164,851,1106,765,1001,1222,1586,taxi_card_2025_26 p6; maxicab_12_seater_2025_26 sno 196
+eastern-ladakh-tukla,eastern-ladakh,Tukla,1,,3815,4961,3468,4510,3153,4100,2995,3895,2716,3530,4298,5590,taxi_card_2025_26 p6; maxicab_12_seater_2025_26 sno 197
+eastern-ladakh-tsokar-taglangla-mahe-bridge,eastern-ladakh,Tsokar Taglangla Mahe Bridge,1,,,13812,,12556,,11300,,10725,,10198,,,taxi_card_2025_26 p6
+eastern-ladakh-upshi,eastern-ladakh,Upshi,1,,2750,3517,2500,3197,2272,2906,2158,2761,1958,2504,3099,3962,taxi_card_2025_26 p6; maxicab_12_seater_2025_26 sno 198
+eastern-ladakh-warila-phoo,eastern-ladakh,Warila-Phoo,1,,7390,9606,6718,8733,6107,7939,5802,7542,5262,6840,8328,10825,taxi_card_2025_26 p6; maxicab_12_seater_2025_26 sno 199
+eastern-ladakh-hanle-to-umlingla,eastern-ladakh,Hanle to Umlingla,1,,,8303,,7548,,6793,,6453,,6130,,,taxi_card_2025_26 p6
+eastern-ladakh-leh-hanle-to-tsomoriri-tsokar-3-days,eastern-ladakh,"Leh Hanle to Tsomoriri, Tsokar 3 days",3,,,31001,,28183,,25364,,24960,,22891,,,taxi_card_2025_26 p6
+leh-manali-brandy-nallah,leh-manali,Brandy Nallah,1,,14463,18800,13148,17091,11952,15537,11354,14760,10218,13284,14939,19422,taxi_card_2025_26 p6; maxicab_12_seater_2025_26 sno 203
+leh-manali-darcha-jispa,leh-manali,Darcha-Jispa,1,,24185,30323,21986,27566,19987,25060,18988,23807,17218,21590,24983,31325,taxi_card_2025_26 p6; maxicab_12_seater_2025_26 sno 204
+leh-manali-dipring,leh-manali,Dipring,1,,8334,11008,7576,10007,6887,9098,6543,8643,6029,7836,8746,11372,taxi_card_2025_26 p6; maxicab_12_seater_2025_26 sno 205
+leh-manali-dhad-via-taglangla,leh-manali,Dhad via Taglangla,1,,10896,14158,9905,12871,9005,11701,8555,11116,7758,10079,11255,14623,taxi_card_2025_26 p6; maxicab_12_seater_2025_26 sno 206
+leh-manali-gya,leh-manali,Gya,1,,4924,6400,4476,5818,4069,5289,3865,5024,3504,4555,5273,6911,taxi_card_2025_26 p6; maxicab_12_seater_2025_26 sno 207
+leh-manali-keylong,leh-manali,Keylong,1,,27009,35112,24554,31920,22322,29018,21206,27567,19228,24997,27900,36271,taxi_card_2025_26 p6; maxicab_12_seater_2025_26 sno 208
+leh-manali-kharnak-via-taglangla,leh-manali,Kharnak via Taglangla,1,,9849,12805,8954,11641,8140,10583,7733,10054,7013,9117,9079,11802,taxi_card_2025_26 p6; maxicab_12_seater_2025_26 sno 209
+leh-manali-manali-in-2-days,leh-manali,Manali in 2 days,2,,31607,41093,28734,37357,26122,33961,24816,33263,22503,29258,34135,44381,taxi_card_2025_26 p6; maxicab_12_seater_2025_26 sno 210
+leh-manali-miru,leh-manali,Miru,1,,3593,4673,3266,4248,2969,3862,2820,3669,2558,3326,3879,5046,taxi_card_2025_26 p6; maxicab_12_seater_2025_26 sno 211
+leh-manali-rumtse,leh-manali,Rumtse,1,,5418,7088,4925,6444,4477,5859,4253,5566,3856,5048,5850,7655,taxi_card_2025_26 p6; maxicab_12_seater_2025_26 sno 212
+leh-manali-serchu,leh-manali,Serchu,1,,17202,22360,15638,20327,14216,18479,13505,17555,12245,15919,17769,23099,taxi_card_2025_26 p7; maxicab_12_seater_2025_26 sno 213
+leh-manali-spang,leh-manali,Spang,1,,12551,16319,11410,14835,10372,13486,9853,12812,8936,11617,12965,16876,taxi_card_2025_26 p7; maxicab_12_seater_2025_26 sno 214
+leh-manali-taglang-la,leh-manali,Taglang La,1,,6568,8537,5971,7761,5428,7055,5699,6702,4676,6078,8328,10825,taxi_card_2025_26 p7; maxicab_12_seater_2025_26 sno 215
+leh-manali-tsokar-via-taglang-la,leh-manali,Tsokar via Taglang La,1,,8932,11612,8120,10556,7382,9596,7012,9116,6359,8266,9227,11994,taxi_card_2025_26 p7; maxicab_12_seater_2025_26 sno 216
+leh-manali-zara-via-taglang-la,leh-manali,Zara via Taglang La,1,,8789,11426,7990,10387,7263,9442,6900,8970,6258,8234,10174,13226,taxi_card_2025_26 p7; maxicab_12_seater_2025_26 sno 217
+leh-srinagar-baltal,leh-srinagar,Baltal,1,,19922,25900,18111,23545,16465,21405,15642,20335,14183,18439,21515,27971,taxi_card_2025_26 p7; maxicab_12_seater_2025_26 sno 292
+leh-srinagar-sonamarg,leh-srinagar,Sonamarg,1,,19483,25461,17712,23146,16102,21042,15297,19990,13837,18093,20579,26755,taxi_card_2025_26 p7; maxicab_12_seater_2025_26 sno 291
+leh-srinagar-drass-war-memorial-1-day,leh-srinagar,Drass War Memorial 1 day,1,,14086,18781,12805,17074,11641,15522,11059,14746,9953,13270,14927,19402,taxi_card_2025_26 p7; maxicab_12_seater_2025_26 sno 290
+leh-srinagar-drass-war-memorial-2-days,leh-srinagar,Drass War Memorial 2 days,2,,,21663,,19694,,17904,,17009,,15306,,22096,taxi_card_2025_26 p7; maxicab_12_seater_2025_26 sno 289
+leh-srinagar-jammu-in-2-days,leh-srinagar,Jammu in 2 days,2,,38051,49468,34592,44971,31448,40882,29876,38838,27090,35219,39310,51224,taxi_card_2025_26 p7; maxicab_12_seater_2025_26 sno 295
+leh-srinagar-jammu-in-3-days,leh-srinagar,Jammu in 3 days,3,,41737,54259,37943,49326,34494,44841,32769,42599,29727,38628,,,taxi_card_2025_26 p7
+leh-srinagar-kargil-kumbathang,leh-srinagar,Kargil-Kumbathang,1,,13013,17925,11830,16295,10755,14814,10217,14073,9265,12760,13443,18516,taxi_card_2025_26 p7; maxicab_12_seater_2025_26 sno 286
+leh-srinagar-kargil,leh-srinagar,Kargil,1,,12063,16085,10966,14623,9969,13293,9470,12628,8524,11365,12303,16618,taxi_card_2025_26 p7; maxicab_12_seater_2025_26 sno 283
+leh-srinagar-kargil-drass-via-batalik-in-2-days,leh-srinagar,Kargil-Drass via Batalik in 2 days,2,,,23371,,21246,,19315,,18349,,16637,,27140,taxi_card_2025_26 p7; maxicab_12_seater_2025_26 sno 296
+leh-srinagar-kargil-via-batalik-in-2-days,leh-srinagar,Kargil via Batalik in 2 days,2,,16822,21870,15293,19882,13903,18075,13208,17171,11978,15570,17976,22593,taxi_card_2025_26 p7; maxicab_12_seater_2025_26 sno 284
+leh-srinagar-kargil-via-sanjak-in-2-days,leh-srinagar,Kargil via Sanjak in 2 days,2,,13538,17599,12307,15999,11188,14545,10628,13818,9637,11934,13971,18182,taxi_card_2025_26 p7; maxicab_12_seater_2025_26 sno 285
+leh-srinagar-srinagar-drop-in-1-day,leh-srinagar,Srinagar drop in 1 day,1,,22911,,20828,,18934,,17987,,16311,,23603,,taxi_card_2025_26 p7; maxicab_12_seater_2025_26 sno 293
+leh-srinagar-srinagar-in-2-days,leh-srinagar,Srinagar in 2 days,2,,26939,34991,24490,31810,22264,28918,21150,27472,19179,24910,27831,36134,taxi_card_2025_26 p7; maxicab_12_seater_2025_26 sno 294
+leh-srinagar-dah-beema-kargil-via-batalik-back-to-leh-via-lamayuru-in-3-days,leh-srinagar,Dah-Beema-Kargil via Batalik back to Leh via Lamayuru in 3 days,3,,,25049,,22772,,20702,,19667,,17833,,25876,taxi_card_2025_26 p7; maxicab_12_seater_2025_26 sno 287
+leh-srinagar-srinagar-via-kargil-batalik-in-2-days,leh-srinagar,Srinagar via Kargil-Batalik in 2 days,2,,29867,37919,27152,34472,24684,31338,23450,29771,21490,27220,31225,39642,taxi_card_2025_26 p8; maxicab_12_seater_2025_26 sno 288
+sham-sightseeing-alchi-likir-lamayuru-temisgam-hemisshukpachan-rezong-in-1-day,sham-sightseeing,Alchi-Likir-Lamayuru-Temisgam-Hemisshukpachan-Rezong in 1 day,1,,,11135,,10123,,9203,,8743,,7869,,11247,taxi_card_2025_26 p8; maxicab_12_seater_2025_26 sno 85
+sham-sightseeing-alchi-likir-rezong-lamayuru-temisgam-aang-back-via,sham-sightseeing,Alchi-Likir-Rezong-Lamayuru-Temisgam-Aang back via Hemisshukpachan in 2 days,2,,,14983,,13621,,12383,,11764,,10588,,15134,taxi_card_2025_26 p8; maxicab_12_seater_2025_26 sno 86
+around-leh-agling,around-leh,Agling,1,,360,463,327,421,297,383,282,364,255,330,530,652,taxi_card_2025_26 p8; maxicab_12_seater_2025_26 sno 90
+around-leh-changspa,around-leh,Changspa,1,,202,263,184,239,167,218,159,207,144,187,530,652,taxi_card_2025_26 p8; maxicab_12_seater_2025_26 sno 91
+around-leh-choglamsar-bridge,around-leh,Choglamsar Bridge,1,,527,685,479,623,436,566,414,538,375,487,665,789,taxi_card_2025_26 p8; maxicab_12_seater_2025_26 sno 92
+around-leh-choglamsar-village,around-leh,Choglamsar Village,1,,527,685,479,623,436,566,414,538,375,487,,,taxi_card_2025_26 p8
+around-leh-chubi-katpa,around-leh,Chubi-Katpa,1,,216,278,196,253,178,230,169,218,154,198,530,652,taxi_card_2025_26 p8; maxicab_12_seater_2025_26 sno 93
+around-leh-gangles,around-leh,Gangles,1,,468,605,425,550,386,500,367,475,331,432,544,666,taxi_card_2025_26 p8; maxicab_12_seater_2025_26 sno 94
+around-leh-gonpa-village,around-leh,Gonpa Village,1,,406,525,369,477,335,433,318,411,289,373,445,576,taxi_card_2025_26 p8; maxicab_12_seater_2025_26 sno 95
+around-leh-gyamtsa,around-leh,Gyamtsa,1,,614,799,558,726,507,660,481,627,436,569,629,750,taxi_card_2025_26 p8; maxicab_12_seater_2025_26 sno 96
+around-leh-hall-of-fame-night-show,around-leh,Hall of Fame Night Show,1,,,883,,803,,730,,693,,624,,1106,taxi_card_2025_26 p8; maxicab_12_seater_2025_26 sno 97
+around-leh-hall-of-fame,around-leh,Hall of Fame,1,,,465,,423,,385,,366,,329,,652,taxi_card_2025_26 p8; maxicab_12_seater_2025_26 sno 98
+around-leh-disket-tsal-housing-colony,around-leh,Disket-tsal / Housing Colony,1,,274,366,249,333,226,302,215,287,193,259,530,652,taxi_card_2025_26 p8; maxicab_12_seater_2025_26 sno 99
+around-leh-khagshal,around-leh,Khagshal,1,,278,363,253,330,230,300,218,285,198,258,530,652,taxi_card_2025_26 p8; maxicab_12_seater_2025_26 sno 100
+around-leh-leh-palace,around-leh,Leh Palace,1,,311,406,283,369,257,335,244,318,222,289,530,652,taxi_card_2025_26 p8; maxicab_12_seater_2025_26 sno 101
+around-leh-mahabodhi,around-leh,Mahabodhi,1,,559,608,508,553,462,502,439,477,398,517,665,786,taxi_card_2025_26 p8; maxicab_12_seater_2025_26 sno 102
+around-leh-sabu-gonpa,around-leh,Sabu Gonpa,1,,499,652,454,593,412,539,391,512,355,463,549,717,taxi_card_2025_26 p8; maxicab_12_seater_2025_26 sno 103
+around-leh-sabu-oracle,around-leh,Sabu Oracle,1,,,921,,837,,761,,723,,655,,,taxi_card_2025_26 p8
+around-leh-sabu-zong,around-leh,Sabu Zong,1,,1186,1542,1078,1402,980,1275,931,1211,844,1100,,,taxi_card_2025_26 p9
+around-leh-shambala-hotel,around-leh,Shambala Hotel,1,,268,350,244,318,222,289,211,274,191,248,,,taxi_card_2025_26 p9
+around-leh-shanti-stupa,around-leh,Shanti Stupa,1,,282,455,256,414,233,376,221,357,248,323,530,652,taxi_card_2025_26 p9; maxicab_12_seater_2025_26 sno 106
+around-leh-skalzangling,around-leh,Skalzangling,1,,282,367,256,334,233,304,221,289,201,261,530,652,taxi_card_2025_26 p9; maxicab_12_seater_2025_26 sno 107
+around-leh-skara,around-leh,Skara,1,,268,382,244,347,222,316,211,300,191,248,530,652,taxi_card_2025_26 p9; maxicab_12_seater_2025_26 sno 108
+around-leh-sangkar,around-leh,Sangkar,1,,268,350,244,318,222,289,211,274,191,248,530,652,taxi_card_2025_26 p9; maxicab_12_seater_2025_26 sno 109
+around-leh-tsemo,around-leh,Tsemo,1,,381,493,346,448,315,407,299,387,271,350,530,652,taxi_card_2025_26 p9; maxicab_12_seater_2025_26 sno 110
+around-leh-youtung,around-leh,Youtung,1,,294,382,267,347,243,316,231,300,209,273,530,652,taxi_card_2025_26 p9; maxicab_12_seater_2025_26 sno 111
+nubra-burma,nubra,Burma,1,,15554,20961,14140,19055,12854,17322,12211,16456,9919,14922,,,taxi_card_2025_26 p9
+nubra-base-camp,nubra,Base Camp,1,,14064,17962,12785,16329,11622,14844,11041,14102,10011,12787,,,taxi_card_2025_26 p9
+nubra-cp,nubra,CP,1,,11516,14971,10469,13610,9517,12373,9041,11754,8198,10659,12430,15270,taxi_card_2025_26 p9; maxicab_12_seater_2025_26 sno 231
+nubra-charasa,nubra,Charasa,1,,12343,15641,11221,14219,10201,12926,9691,12280,8787,11135,12739,16158,taxi_card_2025_26 p9; maxicab_12_seater_2025_26 sno 232
+nubra-digger,nubra,Digger,1,,7050,9166,6409,8333,5827,7576,5536,7197,5019,6526,7613,9900,taxi_card_2025_26 p9; maxicab_12_seater_2025_26 sno 233
+nubra-diskit,nubra,Diskit,1,,8511,11062,7737,10056,7033,9142,6681,8685,6060,7875,8791,11427,taxi_card_2025_26 p9; maxicab_12_seater_2025_26 sno 234
+nubra-diskit-via-warila,nubra,Diskit via Warila,1,,12080,15706,10982,14278,9984,12980,9485,12331,8601,11181,,,taxi_card_2025_26 p9
+nubra-hunder,nubra,Hunder,1,,8697,11307,7906,10279,7187,9344,6828,8877,6191,8051,8984,11780,taxi_card_2025_26 p9; maxicab_12_seater_2025_26 sno 235
+nubra-khaltsar,nubra,Khaltsar,1,,6846,8656,6224,7869,5658,7153,5375,6795,4873,6163,7071,8940,taxi_card_2025_26 p9; maxicab_12_seater_2025_26 sno 236
+nubra-khardung-la-top,nubra,Khardung La Top,1,,,5288,,4807,,4370,,4151,,3735,,6893,taxi_card_2025_26 p9; maxicab_12_seater_2025_26 sno 237
+nubra-khardong-village,nubra,Khardong Village,1,,6032,7097,5484,6452,4985,5865,4736,5572,4295,5053,6231,7467,taxi_card_2025_26 p9; maxicab_12_seater_2025_26 sno 238
+nubra-kuri,nubra,Kuri,1,,10055,13070,9141,11882,8310,10802,7894,10262,7159,9306,10387,13501,taxi_card_2025_26 p9; maxicab_12_seater_2025_26 sno 239
+nubra-north-pullu,nubra,North Pullu,1,,5558,7227,5053,6570,4593,5973,4363,5674,3957,5146,5740,7329,taxi_card_2025_26 p9; maxicab_12_seater_2025_26 sno 240
+nubra-panamik,nubra,Panamik,1,,8930,11609,8118,10554,7380,9594,7011,9114,6358,8265,9225,11993,taxi_card_2025_26 p9; maxicab_12_seater_2025_26 sno 241
+nubra-partapur,nubra,Partapur,1,,8930,11609,8118,10554,7380,9594,7011,9114,6358,7632,9225,11993,taxi_card_2025_26 p9; maxicab_12_seater_2025_26 sno 242
+nubra-sasoma,nubra,Sasoma,1,,10401,13521,9455,12292,8595,11175,8165,10616,7405,9626,10745,13968,taxi_card_2025_26 p9; maxicab_12_seater_2025_26 sno 243
+nubra-skuru,nubra,Skuru,1,,10379,13493,9435,12266,8578,11151,8149,10593,7390,9606,10723,14421,taxi_card_2025_26 p9; maxicab_12_seater_2025_26 sno 244
+nubra-south-pullu,nubra,South Pullu,1,,1894,2464,1722,2240,1563,2036,1485,1934,1349,1754,2046,2659,taxi_card_2025_26 p9; maxicab_12_seater_2025_26 sno 245
+nubra-staksha,nubra,Staksha,1,,8715,11332,7923,10302,7203,9365,6843,8897,6206,8068,9003,11694,taxi_card_2025_26 p9; maxicab_12_seater_2025_26 sno 246
+nubra-sumoor,nubra,Sumoor,1,,8507,11056,7734,10051,7031,9138,6679,8681,6056,7873,8788,11422,taxi_card_2025_26 p9; maxicab_12_seater_2025_26 sno 247
+nubra-sumoor-via-warila,nubra,Sumoor via Warila,1,,12032,15641,10938,14219,9944,12926,9446,12280,8566,11135,,,taxi_card_2025_26 p10
+nubra-tigge,nubra,Tigge,1,,8715,11332,7923,10302,7203,9365,6843,8897,6206,8068,,,taxi_card_2025_26 p10
+nubra-tyakshi,nubra,Tyakshi,1,,14307,18602,13006,16911,11824,15374,11233,14605,10186,13242,,,taxi_card_2025_26 p10
+nubra-thoise,nubra,Thoise,1,,9563,12433,8694,11303,7903,10275,7508,9761,6810,8512,9879,12844,taxi_card_2025_26 p10; maxicab_12_seater_2025_26 sno 249
+nubra-turtuk-in-2-days,nubra,Turtuk in 2 days,2,,14064,17962,12785,16329,11623,14844,11042,14102,10016,12788,,,taxi_card_2025_26 p10
+nubra-t-mort-to-tiger-and-back,nubra,T. Mort to Tiger and Back,1,,,1155,,1050,,945,,897,,852,,,taxi_card_2025_26 p10
+airport-transfers-airport-to-around-leh-within-7-km,airport-transfers,Airport to around Leh within 7 km,1,,734,1029,667,935,606,850,606,850,578,812,1132,1400,taxi_card_2025_26 p10; maxicab_12_seater_2025_26 sno 302
+airport-transfers-choglamsar-bridge,airport-transfers,Choglamsar Bridge,1,,805,1172,732,1065,665,968,665,968,636,924,,,taxi_card_2025_26 p10
+airport-transfers-sabu-ayu,airport-transfers,Sabu-Ayu,1,,734,1029,667,935,606,850,606,850,578,812,,,taxi_card_2025_26 p10
+airport-transfers-stok-palace,airport-transfers,Stok Palace,1,,971,1945,883,1768,803,1607,803,1607,766,1533,,,taxi_card_2025_26 p10
+sham-sightseeing-alchi-mangu-sumda-chun,sham-sightseeing,Alchi-Mangu-Sumda Chun,1,,,7546,,6860,,6236,,5924,,5372,,9434,taxi_card_2025_26 p10; maxicab_12_seater_2025_26 sno 73
+sham-sightseeing-alchi-lamayuru,sham-sightseeing,Alchi-Lamayuru,1,,7244,8722,6585,7929,5986,7208,5687,6847,5155,6209,7617,9174,taxi_card_2025_26 p10; maxicab_12_seater_2025_26 sno 74
+sham-sightseeing-alchi-likir,sham-sightseeing,Alchi-Likir,1,,4001,4737,3637,4306,3307,3915,3142,3719,2849,3371,4509,5337,taxi_card_2025_26 p10; maxicab_12_seater_2025_26 sno 75
+sham-sightseeing-alchi-likir-basgo,sham-sightseeing,Alchi-Likir-Basgo,1,,4371,5156,3974,4687,3612,4261,3432,4048,3111,3658,4925,5810,taxi_card_2025_26 p10; maxicab_12_seater_2025_26 sno 76
+sham-sightseeing-alchi-likir-rezong,sham-sightseeing,Alchi-Likir-Rezong,1,,,6458,,5871,,5337,,5070,,4597,,7316,taxi_card_2025_26 p10; maxicab_12_seater_2025_26 sno 77
+sham-sightseeing-alchi-likir-basgo-ulley-tokpo,sham-sightseeing,Alchi-Likir-Basgo-Ulley Tokpo,1,,,6239,,5672,,5157,,4899,,4442,,6737,taxi_card_2025_26 p10; maxicab_12_seater_2025_26 sno 78
+sham-sightseeing-alchi-lamayuru-likir-in-1-day,sham-sightseeing,Alchi-Lamayuru-Likir in 1 day,1,,8077,9214,7343,8376,6676,7614,6342,7233,5751,6560,9104,10383,taxi_card_2025_26 p10; maxicab_12_seater_2025_26 sno 80
+sham-sightseeing-alchi-likir-rezong-ulley-tokpo-basgo-lamayuru-in-2-days,sham-sightseeing,Alchi-Likir-Rezong-Ulley Tokpo-Basgo-Lamayuru in 2 days,2,,,12397,,11270,,10245,,9732,,8825,,,taxi_card_2025_26 p11
+sham-sightseeing-alchi-likir-mangu,sham-sightseeing,Alchi-Likir-Mangu,1,,,6113,,5557,,5052,,4799,,4021,,6889,taxi_card_2025_26 p11; maxicab_12_seater_2025_26 sno 81
+sham-sightseeing-phyang-alchi-likir-rezong-ulley-tokpo-basgo-lamayuru-dah-in-2,sham-sightseeing,Phyang-Alchi-Likir-Rezong-Ulley Tokpo-Basgo-Lamayuru-Dah in 2 days,2,,,17745,,16132,,14665,,13932,,12633,,,taxi_card_2025_26 p11
+sham-sightseeing-hall-of-fame-magnetic-hill-pathar-sahib-sangam-spituk-alchi,sham-sightseeing,Hall of Fame-Magnetic Hill-Pathar Sahib-Sangam-Spituk-Alchi-Likir,1,,,6410,,5827,,5297,,5032,,4529,,6537,taxi_card_2025_26 p11; maxicab_12_seater_2025_26 sno 82
+sham-sightseeing-temisgam-pickup-lamayuru-back-to-leh,sham-sightseeing,Temisgam pickup-Lamayuru back to Leh,1,,,9214,,8376,,7614,,7233,,6560,,9838,taxi_card_2025_26 p11; maxicab_12_seater_2025_26 sno 84
+sham-sightseeing-dah-beema-sanjak-back-to-leh-via-lamayuru-in-2-days,sham-sightseeing,Dah-Beema-Sanjak back to Leh via Lamayuru in 2 days,2,,,19414,,17649,,16044,,15242,,13822,,20883,taxi_card_2025_26 p11; maxicab_12_seater_2025_26 sno 87
+sham-sightseeing-dah-beema-back-to-leh-via-lamayuru-in-2-days,sham-sightseeing,Dah-Beema back to Leh via Lamayuru in 2 days,2,,,14553,,13230,,12027,,11426,,10362,,15655,taxi_card_2025_26 p11; maxicab_12_seater_2025_26 sno 88
+leh-sightseeing-spituk-phyang,leh-sightseeing,Spituk-Phyang,1,,,1932,,1757,,1597,,1517,,1376,,2178,taxi_card_2025_26 p11; maxicab_12_seater_2025_26 sno 112
+leh-sightseeing-spituk-phyang-sankar,leh-sightseeing,Spituk-Phyang-Sankar,1,,,2299,,2090,,1900,,1805,,1636,,2602,taxi_card_2025_26 p11; maxicab_12_seater_2025_26 sno 113
+leh-sightseeing-shanti-stupa-leh-palace-sankar,leh-sightseeing,Shanti Stupa-Leh Palace-Sankar,1,,,1590,,1446,,1314,,1248,,1133,,2033,taxi_card_2025_26 p11; maxicab_12_seater_2025_26 sno 115
+leh-sightseeing-shanti-stupa-sankar,leh-sightseeing,Shanti Stupa-Sankar,1,,,676,,615,,559,,531,,480,,1304,taxi_card_2025_26 p11; maxicab_12_seater_2025_26 sno 116
+leh-sightseeing-shanti-stupa-leh-palace-tsemo,leh-sightseeing,Shanti Stupa-Leh Palace-Tsemo,1,,,1590,,1446,,1314,,1248,,1133,,2608,taxi_card_2025_26 p12; maxicab_12_seater_2025_26 sno 117
+leh-sightseeing-shanti-stupa-hall-of-fame-market,leh-sightseeing,Shanti Stupa-Hall of Fame-Market,1,,,1842,,1675,,1522,,1446,,1312,,1958,taxi_card_2025_26 p12; maxicab_12_seater_2025_26 sno 118
+leh-sightseeing-shanti-stupa-leh-palace-market,leh-sightseeing,Shanti Stupa-Leh Palace-Market,1,,,1842,,1675,,1522,,1446,,1312,,1958,taxi_card_2025_26 p12; maxicab_12_seater_2025_26 sno 119
+leh-sightseeing-shanti-stupa-leh-palace,leh-sightseeing,Shanti Stupa-Leh Palace,1,,,867,,783,,712,,676,,608,,1304,taxi_card_2025_26 p12; maxicab_12_seater_2025_26 sno 120
+leh-sightseeing-shanti-stupa-market,leh-sightseeing,Shanti Stupa-Market,1,,,787,,716,,651,,584,,525,,1304,taxi_card_2025_26 p12; maxicab_12_seater_2025_26 sno 121
+leh-sightseeing-leh-palace-market,leh-sightseeing,Leh Palace-Market,1,,,738,,671,,610,,579,,521,,1304,taxi_card_2025_26 p12; maxicab_12_seater_2025_26 sno 122
+leh-sightseeing-hall-of-fame-magnetic-hill-pathar-sahib-sangam-spituk,leh-sightseeing,Hall of Fame-Magnetic Hill-Pathar Sahib-Sangam-Spituk,1,,,4123,,3749,,3408,,3238,,2935,,4205,taxi_card_2025_26 p12; maxicab_12_seater_2025_26 sno 83
+leh-sightseeing-hall-of-fame,leh-sightseeing,Hall of Fame,1,,,465,,423,,385,,366,,329,,652,taxi_card_2025_26 p12; maxicab_12_seater_2025_26 sno 123
+leh-sightseeing-leh-market,leh-sightseeing,Leh Market,1,,,332,,302,,275,,261,,235,,652,taxi_card_2025_26 p12; maxicab_12_seater_2025_26 sno 124
+leh-sightseeing-matho-stakna,leh-sightseeing,Matho-Stakna,1,,,2579,,2345,,2132,,2025,,1837,,2906,taxi_card_2025_26 p12; maxicab_12_seater_2025_26 sno 125
+leh-sightseeing-takthok-chemday,leh-sightseeing,Takthok-Chemday,1,,,3891,,3538,,3216,,3055,,2772,,4280,taxi_card_2025_26 p12; maxicab_12_seater_2025_26 sno 127
+leh-sightseeing-stok-stakna-matho,leh-sightseeing,Stok-Stakna-Matho,1,,,3070,,2791,,2538,,2411,,2187,,3458,taxi_card_2025_26 p12; maxicab_12_seater_2025_26 sno 128
+leh-sightseeing-palam-stok-via-spituk-pharka,leh-sightseeing,Palam-Stok via Spituk Pharka,1,,,1844,,1677,,1525,,1449,,1313,,2078,taxi_card_2025_26 p12; maxicab_12_seater_2025_26 sno 129
+leh-sightseeing-stok-stakna-matho-hemis,leh-sightseeing,Stok-Stakna-Matho-Hemis,1,,,4961,,4510,,4100,,3895,,3169,,5457,taxi_card_2025_26 p12; maxicab_12_seater_2025_26 sno 130
+leh-sightseeing-stok-stakna,leh-sightseeing,Stok-Stakna,1,,,2680,,2437,,2215,,2104,,1908,,3021,taxi_card_2025_26 p12; maxicab_12_seater_2025_26 sno 131
+leh-sightseeing-shey-thiksay,leh-sightseeing,Shey-Thiksay,1,,,1590,,1446,,1314,,1248,,1133,,1793,taxi_card_2025_26 p12; maxicab_12_seater_2025_26 sno 132
+leh-sightseeing-shey-thiksay-hemis,leh-sightseeing,Shey-Thiksay-Hemis,1,,,3865,,3514,,3194,,3034,,2469,,4252,taxi_card_2025_26 p12; maxicab_12_seater_2025_26 sno 133
+leh-sightseeing-shey-thiksay-hemis-sindhu-ghat-rancho-school,leh-sightseeing,Shey-Thiksay-Hemis-Sindhu Ghat-Rancho School,1,,,4099,,3727,,3388,,3218,,2919,,4509,taxi_card_2025_26 p12; maxicab_12_seater_2025_26 sno 134
+leh-sightseeing-shey-thiksay-hemis-sindhu-ghat-rancho-school-zangdok-palgiri,leh-sightseeing,Shey-Thiksay-Hemis-Sindhu Ghat-Rancho School-Zangdok Palgiri,1,,,4246,,3860,,3509,,3333,,3166,,4745,taxi_card_2025_26 p13; maxicab_12_seater_2025_26 sno 135
+leh-sightseeing-shey-thiksay-stok-zangdok-palgiri,leh-sightseeing,Shey-Thiksay-Stok-Zangdok Palgiri,1,,,4762,,2511,,2282,,2168,,1763,,,taxi_card_2025_26 p13 (fortuner printed 4762 - looks inconsistent)
+leh-sightseeing-shey-thiksay-stok,leh-sightseeing,Shey-Thiksay-Stok,1,,,2242,,2039,,1853,,1760,,1596,,2527,taxi_card_2025_26 p13; maxicab_12_seater_2025_26 sno 136
+leh-sightseeing-shey-thiksay-stok-hemis,leh-sightseeing,Shey-Thiksay-Stok-Hemis,1,,,4450,,4046,,3678,,3494,,3128,,4796,taxi_card_2025_26 p13; maxicab_12_seater_2025_26 sno 137
+leh-sightseeing-shey-thiksay-hemis-stakna,leh-sightseeing,Shey-Thiksay-Hemis-Stakna,1,,,4158,,3780,,3436,,3264,,2783,,4441,taxi_card_2025_26 p13; maxicab_12_seater_2025_26 sno 138
+leh-sightseeing-chemday-takthok-hemis,leh-sightseeing,Chemday-Takthok-Hemis,1,,,4392,,3993,,3630,,3448,,2882,,4831,taxi_card_2025_26 p13; maxicab_12_seater_2025_26 sno 126; maxicab_12_seater_2025_26 sno 139
+leh-sightseeing-chemday-takthok-stok-stakna-matho,leh-sightseeing,Chemday-Takthok-Stok-Stakna-Matho,1,,,4831,,4392,,3993,,3793,,3495,,5314,taxi_card_2025_26 p13; maxicab_12_seater_2025_26 sno 140
+leh-sightseeing-shey-thiksay-hemis-stakna-stok-matho-chemday-takthok,leh-sightseeing,Shey-Thiksay-Hemis-Stakna-Stok-Matho-Chemday-Takthok,1,,,6092,,5539,,5036,,4784,,4338,,6701,taxi_card_2025_26 p13; maxicab_12_seater_2025_26 sno 141
+eastern-ladakh-sightseeing-tsomoriri-via-mahay-bridge,eastern-ladakh-sightseeing,Tsomoriri via Mahay Bridge,1,,12332,17273,11211,15703,10191,14276,9681,13562,9197,12298,13317,18655,taxi_card_2025_26 p13; maxicab_12_seater_2025_26 sno 200
+eastern-ladakh-sightseeing-dhad-tsokar-tsomoriri-back-via-mahay-bridge-in-2-days,eastern-ladakh-sightseeing,Dhad-Tsokar-Tsomoriri back via Mahay Bridge in 2 days,2,,,27051,,24592,,22356,,21238,,19561,,26674,taxi_card_2025_26 p13; maxicab_12_seater_2025_26 sno 201
+eastern-ladakh-sightseeing-tsokar-tsomoriri-via-taglang-la-back-via-mahay-bridge,eastern-ladakh-sightseeing,Tsokar-Tsomoriri via Taglang La back via Mahay Bridge in 2 days,2,,,20911,,19010,,17282,,16418,,14888,,22584,taxi_card_2025_26 p13; maxicab_12_seater_2025_26 sno 202
+eastern-ladakh-sightseeing-tsokar-tsomoriri-manali-in-2-3-days,eastern-ladakh-sightseeing,Tsokar-Tsomoriri-Manali in 2/3 days,3,,41743,55303,37948,50275,34498,45705,32773,43419,30287,39374,45594,59986,taxi_card_2025_26 p13; maxicab_12_seater_2025_26 sno 220
+eastern-ladakh-sightseeing-tsokar-tsomoriri-jispa-in-2-3-days,eastern-ladakh-sightseeing,Tsokar-Tsomoriri-Jispa in 2/3 days,3,,33889,45758,30808,41598,28007,37816,26607,35925,24126,32579,36756,49634,taxi_card_2025_26 p14; maxicab_12_seater_2025_26 sno 221
+eastern-ladakh-sightseeing-tsokar-tsomoriri-keylong-in-2-3-days,eastern-ladakh-sightseeing,Tsokar-Tsomoriri-Keylong in 2/3 days,3,,36253,47651,32957,43319,29961,39381,28463,37412,25810,33926,39322,51686,taxi_card_2025_26 p14; maxicab_12_seater_2025_26 sno 222
+eastern-ladakh-sightseeing-tsomoriri-tsokar-shimla-via-kinnaur-in-5-6-days,eastern-ladakh-sightseeing,Tsomoriri-Tsokar-Shimla via Kinnaur in 5/6 days,6,,67848,,61680,,56072,,53268,,48305,,,,taxi_card_2025_26 p14
+eastern-ladakh-sightseeing-tsomoriri-tsokar-dipring-in-1-2-days,eastern-ladakh-sightseeing,Tsomoriri-Tsokar-Dipring in 1/2 days,2,,17163,22315,15603,20286,14184,18441,13475,17519,12220,15051,17731,23053,taxi_card_2025_26 p14; maxicab_12_seater_2025_26 sno 223
+eastern-ladakh-sightseeing-sarchu-via-tsomoriri-tsokar-in-1-2-days,eastern-ladakh-sightseeing,Sarchu via Tsomoriri-Tsokar in 1/2 days,2,,23542,30605,21402,27823,19457,25293,18484,24028,16763,21790,25536,33209,taxi_card_2025_26 p14; maxicab_12_seater_2025_26 sno 224
+eastern-ladakh-sightseeing-tsomoriri-tsokar-baralacha-in-1-2-days,eastern-ladakh-sightseeing,Tsomoriri-Tsokar-Baralacha in 1/2 days,2,,24492,31837,22265,28943,20241,26312,19229,24996,17437,22666,26265,34533,taxi_card_2025_26 p14; maxicab_12_seater_2025_26 sno 225
+eastern-ladakh-sightseeing-nyoma-loma-bend-tsomoriri-via-mahay-bridge-in-1-2,eastern-ladakh-sightseeing,Nyoma-Loma Bend-Tsomoriri via Mahay Bridge in 1/2 days,2,,13948,20747,12680,18861,11527,17147,10951,16289,9928,14771,15061,22406,taxi_card_2025_26 p14; maxicab_12_seater_2025_26 sno 226
+nubra-sightseeing-diskit-hunder-pangong-via-shyok-in-2-days,nubra-sightseeing,Diskit-Hunder-Pangong via Shyok in 2 days,2,,,22921,,20837,,18943,,17999,,16317,,25050,taxi_card_2025_26 p14; maxicab_12_seater_2025_26 sno 260
+nubra-sightseeing-diskit-hunder-pangong-via-shyok-in-3-days,nubra-sightseeing,Diskit-Hunder-Pangong via Shyok in 3 days,3,,,27116,,24651,,22410,,21289,,19305,,29520,taxi_card_2025_26 p14; maxicab_12_seater_2025_26 sno 261
+nubra-sightseeing-diskit-hunder-turtuk-pangong-via-shyok-in-3-days,nubra-sightseeing,Diskit-Hunder-Turtuk-Pangong via Shyok in 3 days,3,,,32927,,29934,,27213,,25852,,23440,,34971,taxi_card_2025_26 p14; maxicab_12_seater_2025_26 sno 257
+nubra-sightseeing-diskit-hunder-turtuk-pangong-via-shyok-in-4-days,nubra-sightseeing,Diskit-Hunder-Turtuk-Pangong via Shyok in 4 days,4,,,36219,,32926,,29933,,28436,,25783,,39441,taxi_card_2025_26 p15; maxicab_12_seater_2025_26 sno 258
+add-ons-include-turtuk-thang-zero-point,add-ons,Include Turtuk Thang Zero Point,1,add,,932,,847,,770,,731,,658,,,taxi_card_2025_26 p15
+nubra-sightseeing-diskit-hunder-to-pangong-via-warila-and-changla-3-days,nubra-sightseeing,Diskit-Hunder to Pangong via Warila and Changla 3 days,3,,,29196,,26542,,23887,,22693,,21558,,35052,taxi_card_2025_26 p15; maxicab_12_seater_2025_26 sno 276
+nubra-sightseeing-diskit-hunder-sumoor-panamik-turtuk-pangong-via-shyok-in-3,nubra-sightseeing,Diskit-Hunder-Sumoor-Panamik-Turtuk-Pangong via Shyok in 3 days,3,,,34745,,31586,,28714,,27278,,24550,,37744,taxi_card_2025_26 p15; maxicab_12_seater_2025_26 sno 259
+nubra-sightseeing-diskit-hunder-sumoor-panamik-pangong-via-shyok-in-2-days,nubra-sightseeing,Diskit-Hunder-Sumoor-Panamik-Pangong via Shyok in 2 days,2,,,25402,,23093,,20993,,19943,,18105,,,taxi_card_2025_26 p15
+nubra-sightseeing-diskit-hunder-sumoor-panamik-in-2-days,nubra-sightseeing,Diskit-Hunder-Sumoor-Panamik in 2 days,2,,,17016,,15469,,14062,,13359,,12114,,18105,taxi_card_2025_26 p15; maxicab_12_seater_2025_26 sno 254
+nubra-sightseeing-diskit-hunder-in-2-days,nubra-sightseeing,Diskit-Hunder in 2 days,2,,,14287,,12988,,11807,,11217,,10170,,15025,taxi_card_2025_26 p15; maxicab_12_seater_2025_26 sno 251
+nubra-sightseeing-diskit-hunder-in-1-day,nubra-sightseeing,Diskit-Hunder in 1 day,1,,,11790,,10718,,9744,,9257,,8431,,12025,taxi_card_2025_26 p15; maxicab_12_seater_2025_26 sno 250
+nubra-sightseeing-diskit-hunder-sumoor-panamik-via-warila-in-2-days,nubra-sightseeing,Diskit-Hunder-Sumoor-Panamik via Warila in 2 days,2,,,19086,,17351,,15774,,14985,,13587,,21548,taxi_card_2025_26 p15; maxicab_12_seater_2025_26 sno 255
+nubra-sightseeing-diskit-hunder-turtuk-in-2-days,nubra-sightseeing,Diskit-Hunder-Turtuk in 2 days,2,,,19207,,17461,,15874,,15080,,13674,,21883,taxi_card_2025_26 p15; maxicab_12_seater_2025_26 sno 256
+nubra-sightseeing-diskit-hunder-sumoor-in-2-days,nubra-sightseeing,Diskit-Hunder-Sumoor in 2 days,2,,,15149,,13772,,12520,,11894,,10784,,16565,taxi_card_2025_26 p15; maxicab_12_seater_2025_26 sno 253
+nubra-sightseeing-diskit-hunder-sumoor-panamik-via-warila-to-pangong-back-via,nubra-sightseeing,Diskit-Hunder-Sumoor-Panamik via Warila to Pangong back via Changla in 3 days,3,,,31946,,29042,,26402,,25082,,22574,,,taxi_card_2025_26 p16
+nubra-sightseeing-diskit-hunder-sumoor-panamik-base-camp-in-3-days,nubra-sightseeing,Diskit-Hunder-Sumoor-Panamik-Base Camp in 3 days,3,,,25807,,23461,,21328,,20262,,19248,,28898,taxi_card_2025_26 p16; maxicab_12_seater_2025_26 sno 298
+nubra-sightseeing-diskit-hunder-sumoor-panamik-base-camp-pangong-via-shyok-in-3,nubra-sightseeing,Diskit-Hunder-Sumoor-Panamik-Base Camp-Pangong via Shyok in 3 days,3,,,34194,,31085,,28259,,26846,,25504,,37452,taxi_card_2025_26 p16; maxicab_12_seater_2025_26 sno 299
+nubra-sightseeing-sumoor-panamik-base-camp-in-2-days,nubra-sightseeing,Sumoor-Panamik-Base Camp in 2 days,2,,,,,17176,,15614,,14833,,14092,,,taxi_card_2025_26 p16 (fortuner return blank)
+multi-day-circuits-diskit-hunder-turtuk-pangong-via-shyok-tsomoriri-via-tsaga-la,multi-day-circuits,Diskit-Hunder-Turtuk-Pangong via Shyok-Tsomoriri via Tsaga La back via Tsokar-Taglang La in 5 days (Code 1),5,,,51093,,46448,,42226,,40115,,36375,,56110,taxi_card_2025_26 p16; maxicab_12_seater_2025_26 sno 272
+multi-day-circuits-diskit-hunder-sumoor-panamik-turtuk-pangong-via-shyok,multi-day-circuits,Diskit-Hunder-Sumoor-Panamik-Turtuk-Pangong via Shyok-Tsomoriri via Tsaga La back via Tsokar-Taglang La in 5 days (Code 2),5,,,53574,,48704,,44246,,42034,,38141,,,taxi_card_2025_26 p16
+multi-day-circuits-diskit-hunder-turtuk-pangong-via-shyok-tsomoriri-via-chushul,multi-day-circuits,"Diskit-Hunder-Turtuk-Pangong via Shyok-Tsomoriri via Chushul, Yaya Tso back via Tsokar-Taglang La in 5 days",5,,,49312,,44829,,40754,,38716,,34844,,54294,taxi_card_2025_26 p17; maxicab_12_seater_2025_26 sno 273
+multi-day-circuits-diskit-hunder-sumoor-panamik-turtuk-pangong-via-shyok-2,multi-day-circuits,"Diskit-Hunder-Sumoor-Panamik-Turtuk-Pangong via Shyok-Tsomoriri via Chushul, Yaya Tso back via Tsokar-Taglang La in 5 days",5,,,51756,,47051,,42774,,40635,,36571,,,taxi_card_2025_26 p17
+add-ons-include-hanle-in-code-1-2-trip,add-ons,Include Hanle in Code 1 & 2 trip,1,add,,5124,,4658,,4235,,4023,,3647,,5226,taxi_card_2025_26 p17; maxicab_12_seater_2025_26 sno 279
+add-ons-exclude-turtuk-from-code-1-2-trip-deduct,add-ons,Exclude Turtuk from Code 1 & 2 trip (deduct),1,deduct,,5811,,5283,,4803,,4563,,4136,,,taxi_card_2025_26 p17
+add-ons-include-insa-in-code-2-trip,add-ons,Include Insa in Code 2 trip,1,add,,666,,605,,550,,522,,470,,679,taxi_card_2025_26 p17; maxicab_12_seater_2025_26 sno 278
+add-ons-coming-back-from-mahay-bridge-deduct,add-ons,Coming back from Mahay Bridge (deduct),1,deduct,,3639,,3308,,3007,,2857,,2589,,,taxi_card_2025_26 p17
+add-ons-include-manali-drop-in-code-1-2-trip,add-ons,Include Manali drop in Code 1 & 2 trip,1,add,,23085,,20986,,19078,,18124,,16434,,25389,taxi_card_2025_26 p17; maxicab_12_seater_2025_26 sno 282
+add-ons-en-route-hemis-thiksay-shey,add-ons,En route Hemis-Thiksay-Shey,1,add,,1255,,1141,,1037,,985,,880,,,taxi_card_2025_26 p17
+multi-day-circuits-diskit-hunder-turtuk-thang-pangong-kuyul-demjok-umlingla,multi-day-circuits,Diskit-Hunder-Turtuk (Thang)-Pangong-Kuyul-Demjok-Umlingla-Hanle-Tsomoriri via Taglang La in 6 days,6,,,70069,,63699,,57329,,54462,,51739,,,taxi_card_2025_26 p18
+multi-day-circuits-diskit-hunder-turtuk-thang-pangong-hanle-umlingla-tsomoriri,multi-day-circuits,Diskit-Hunder-Turtuk (Thang)-Pangong-Hanle-Umlingla-Tsomoriri via Taglang La in 6 days,6,,,66298,,60271,,54243,,51531,,48955,,,taxi_card_2025_26 p18
+multi-day-circuits-diskit-hunder-turtuk-thang-base-camp-pangong-kuyul-demjok,multi-day-circuits,Diskit-Hunder-Turtuk (Thang)-Base Camp-Pangong-Kuyul-Demjok-Umlingla-Hanle-Tsomoriri via Taglang La in 7 days,7,,,81342,,73947,,66552,,63224,,60063,,,taxi_card_2025_26 p18
+multi-day-circuits-diskit-hunder-turtuk-thang-base-camp-pangong-hanle-umlingla,multi-day-circuits,Diskit-Hunder-Turtuk (Thang)-Base Camp-Pangong-Hanle-Umlingla-Tsomoriri via Taglang La in 7 days,7,,,77571,,70519,,63467,,60293,,57279,,,taxi_card_2025_26 p18
+multi-day-circuits-diskit-hunder-turtuk-thang-pangong-hanle-via-yaya-tso,multi-day-circuits,Diskit-Hunder-Turtuk (Thang)-Pangong-Hanle via Yaya Tso-Umlingla-Tsomoriri via Taglang La in 6 days,6,,,67838,,61671,,55643,,52931,,49095,,,taxi_card_2025_26 p18
+eastern-ladakh-kharu,eastern-ladakh,Kharu,1,,1898,2473,1725,2248,1569,2044,1490,1942,1352,1760,2137,2787,taxi_card_2025_26 p5; maxicab_12_seater_2025_26 sno 161
+eastern-ladakh-kairay,eastern-ladakh,Kairay,1,,5272,6852,4793,6229,4357,5663,4139,5380,3754,4878,5941,7721,taxi_card_2025_26 p5; maxicab_12_seater_2025_26 sno 162
+eastern-ladakh-kungyam-doo,eastern-ladakh,Kungyam-Doo,1,,4640,6032,4218,5484,3835,4985,3643,4736,3304,4295,5228,6797,taxi_card_2025_26 p5; maxicab_12_seater_2025_26 sno 163
+eastern-ladakh-kuyul,eastern-ladakh,Kuyul,1,,16089,20917,14626,19015,13296,17286,12631,16422,11454,14893,16646,23573,taxi_card_2025_26 p5; maxicab_12_seater_2025_26 sno 164
+eastern-ladakh-liktsey,eastern-ladakh,Liktsey,1,,3707,4817,3370,4379,3063,3981,2910,3782,2638,3509,4177,4982,taxi_card_2025_26 p5; maxicab_12_seater_2025_26 sno 165
+eastern-ladakh-loma-bend,eastern-ladakh,Loma Bend,1,,10935,14215,9941,12923,9038,11748,8586,11161,7785,10121,13390,17410,taxi_card_2025_26 p5; maxicab_12_seater_2025_26 sno 166
+eastern-ladakh-mahey-bridge,eastern-ladakh,Mahey Bridge,1,,8715,11235,7923,10214,7203,9285,6843,8821,6206,7999,9822,12662,taxi_card_2025_26 p5; maxicab_12_seater_2025_26 sno 167
+eastern-ladakh-mahey-sumdo,eastern-ladakh,Mahey Sumdo,1,,11883,15448,10803,14044,9821,12768,9330,12130,8461,10999,12122,16018,taxi_card_2025_26 p5; maxicab_12_seater_2025_26 sno 168
+eastern-ladakh-martselang,eastern-ladakh,Martselang,1,,2353,3060,2139,2782,1945,2529,1848,2402,1673,2178,2651,3166,taxi_card_2025_26 p5; maxicab_12_seater_2025_26 sno 169
+eastern-ladakh-matho,eastern-ladakh,Matho,1,,1627,2116,1479,1924,1344,1749,1277,1661,1158,1506,1831,2384,taxi_card_2025_26 p5; maxicab_12_seater_2025_26 sno 170
+eastern-ladakh-maan-via-pangong-in-2-days,eastern-ladakh,Maan via Pangong in 2 days,2,,,15666,,14242,,12947,,12299,,11153,,17122,taxi_card_2025_26 p5; maxicab_12_seater_2025_26 sno 171
+eastern-ladakh-maan-merak-via-pangong-in-2-days,eastern-ladakh,Maan-Merak via Pangong in 2 days,2,,,16251,,14774,,13431,,12759,,11570,,17752,taxi_card_2025_26 p5; maxicab_12_seater_2025_26 sno 172
+eastern-ladakh-maan-merak-via-pangong-in-1-day,eastern-ladakh,Maan-Merak via Pangong in 1 day,1,,,14634,,13304,,12094,,11489,,10419,,,taxi_card_2025_26 p5
+eastern-ladakh-nang,eastern-ladakh,Nang,1,,1716,2231,1560,2028,1418,1844,1347,1752,1222,1589,1774,2514,taxi_card_2025_26 p5; maxicab_12_seater_2025_26 sno 175
+eastern-ladakh-nyoma,eastern-ladakh,Nyoma,1,,9551,12417,8683,11288,7894,10262,7499,9749,6799,8841,9881,13992,taxi_card_2025_26 p5; maxicab_12_seater_2025_26 sno 176
+eastern-ladakh-pangong-lake-spangmik-in-1-day,eastern-ladakh,"Pangong Lake, Spangmik in 1 day",1,,,12669,,11517,,10470,,9946,,9021,,13087,taxi_card_2025_26 p5; maxicab_12_seater_2025_26 sno 177
+eastern-ladakh-pangong-lake-spangmik-in-2-days,eastern-ladakh,"Pangong Lake, Spangmik in 2 days",2,,,15081,,13710,,12464,,11841,,10738,,16288,taxi_card_2025_26 p5; maxicab_12_seater_2025_26 sno 178
+eastern-ladakh-leh-to-dbo,eastern-ladakh,Leh to DBO,1,,22077,29437,20070,26761,18063,24085,17160,22880,16302,21736,,,taxi_card_2025_26 p5
+eastern-ladakh-pangong-via-tsaga-la-tsomoriri-tsokar-leh-in-2-nights-3-days,eastern-ladakh,"Pangong via Tsaga La, Tsomoriri-Tsokar-Leh in 2 nights / 3 days",3,,,31746,,28860,,26236,,24924,,22592,,,taxi_card_2025_26 p5
+eastern-ladakh-shang-village,eastern-ladakh,Shang Village,1,,3132,4070,2847,3700,2588,3364,2459,3196,2229,2899,3775,4859,taxi_card_2025_26 p5; maxicab_12_seater_2025_26 sno 180
+eastern-ladakh-shang-sumdo,eastern-ladakh,Shang-Sumdo,1,,2885,3825,2623,3477,2385,3161,2266,3003,2053,2724,3528,4602,taxi_card_2025_26 p5; maxicab_12_seater_2025_26 sno 181
+eastern-ladakh-shang-chokdo,eastern-ladakh,Shang-Chokdo,1,,3182,4245,2893,3859,2630,3508,2498,3333,2266,3022,3815,5177,taxi_card_2025_26 p5; maxicab_12_seater_2025_26 sno 182
+eastern-ladakh-shara,eastern-ladakh,Shara,1,,3247,4221,2952,3837,2684,3488,2550,3313,2312,3004,3660,4756,taxi_card_2025_26 p5; maxicab_12_seater_2025_26 sno 183
+eastern-ladakh-shey,eastern-ladakh,Shey,1,,685,890,623,809,566,736,538,699,487,632,771,1002,taxi_card_2025_26 p5; maxicab_12_seater_2025_26 sno 184
+eastern-ladakh-skidmang,eastern-ladakh,Skidmang,1,,6962,9051,6329,8228,5754,7480,5466,7106,4956,6444,7844,9365,taxi_card_2025_26 p5; maxicab_12_seater_2025_26 sno 185
+multi-day-circuits-diskit-hunder-turtuk-thang-base-camp-pangong-hanle-via-yaya,multi-day-circuits,Diskit-Hunder-Turtuk (Thang)-Base Camp-Pangong-Hanle via Yaya Tso-Umlingla-Tsomoriri via Taglang La in 7 days,7,,,82882,,75347,,67952,,64624,,61463,,,taxi_card_2025_26 p19
+multi-day-circuits-lukung-to-martselang-mikla-return-lukung,multi-day-circuits,Lukung to Martselang-Mikla return Lukung,1,,,4651,,4228,,3805,,3614,,3434,,,taxi_card_2025_26 p19 (single merged figure per car type)
+multi-day-circuits-leh-to-puga-return-via-mahey-bridge,multi-day-circuits,Leh to Puga return via Mahey Bridge,1,,9133,12071,8303,10974,7563,9453,7193,8991,6546,8182,,,taxi_card_2025_26 p19
+multi-day-circuits-diskit-hunder-turtuk-sumoor-panamik-base-camp-pangong-via,multi-day-circuits,Diskit-Hunder-Turtuk-Sumoor-Panamik-Base Camp-Pangong via Shyok in 4 days,4,,,43535,,39578,,35980,,34181,,32472,,48367,taxi_card_2025_26 p19; maxicab_12_seater_2025_26 sno 300
+multi-day-circuits-diskit-hunder-turtuk-sumoor-panamik-base-camp-pangong-via-2,multi-day-circuits,Diskit-Hunder-Turtuk-Sumoor-Panamik-Base Camp-Pangong via Shyok-Tsomoriri-Tsokar back to Leh via Taglang La in 5 days,5,,,57777,,52525,,47750,,45362,,43094,,,taxi_card_2025_26 p19
+multi-day-circuits-diskit-hunder-turtuk-sumoor-panamik-base-camp-pangong-via-3,multi-day-circuits,Diskit-Hunder-Turtuk-Sumoor-Panamik-Base Camp-Pangong via Shyok-Tsomoriri-Tsokar back to Leh via Taglang La in 6 days,6,,,62365,,56696,,51541,,48964,,46516,,,taxi_card_2025_26 p19
+within-nubra-agyam,within-nubra,Agyam,1,,,,,,2362,3074,,,,,2934,3810,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 303"
+within-nubra-aranu,within-nubra,Aranu,1,,,,,,4079,5303,,,,,5057,6575,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 304"
+within-nubra-base-camp,within-nubra,Base Camp,1,,,,,,6599,8249,,,,,6873,9008,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 306"
+within-nubra-bertsog,within-nubra,Bertsog,1,,,,,,4606,5984,,,,,5709,7418,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 305"
+within-nubra-bogdang,within-nubra,Bogdang,1,,,,,,3044,3957,,,,,3772,4905,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 307"
+within-nubra-burma,within-nubra,Burma,1,,,,,,4581,5954,,,,,5678,7381,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 308"
+within-nubra-chamgaeh,within-nubra,Chamgaeh,1,,,,,,2659,3457,,,,,3296,4286,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 309"
+within-nubra-chamshen,within-nubra,Chamshen,1,,,,,,2179,2831,,,,,3511,5012,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 310"
+within-nubra-charasa,within-nubra,Charasa,1,,,,,,4281,5565,,,,,5308,6898,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 311"
+within-nubra-chulunkha,within-nubra,Chulunkha,1,,,,,,3969,4600,,,,,4919,5703,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 312"
+within-nubra-digger,within-nubra,Digger,1,,,,,,3058,3978,,,,,3791,4931,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 313"
+within-nubra-hotong,within-nubra,Hotong,1,,,,,,2085,2711,,,,,2587,3362,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 315"
+within-nubra-hunder,within-nubra,Hunder,1,,,,,,511,663,,,,,635,822,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 314"
+within-nubra-khalsar,within-nubra,Khalsar,1,,,,,,1174,1567,,,,,1495,1943,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 316"
+within-nubra-khardong,within-nubra,Khardong,1,,,,,,2230,2898,,,,,2765,3593,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 317"
+within-nubra-khardong-top,within-nubra,Khardong Top,1,,,,,,3928,5106,,,,,4866,6330,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 318"
+within-nubra-khema,within-nubra,Khema,1,,,,,,3213,4176,,,,,3982,5177,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 319"
+within-nubra-khemi,within-nubra,Khemi,1,,,,,,4581,5659,,,,,5678,7385,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 320"
+within-nubra-khungru,within-nubra,Khungru,1,,,,,,2706,3518,,,,,3354,4359,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 321"
+within-nubra-kubet,within-nubra,Kubet,1,,,,,,3580,4654,,,,,4437,5769,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 322"
+within-nubra-kuri,within-nubra,Kuri,1,,,,,,3981,5180,,,,,4933,6421,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 323"
+within-nubra-largyap-bridge,within-nubra,Largyap Bridge,1,,,,,,2179,2831,,,,,2702,3511,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 324"
+within-nubra-masang-bridge,within-nubra,Masang Bridge,1,,,,,,2414,3137,,,,,,,"taxi_card_2025_26 p20-21 (from Diskit, Innova column)"
+within-nubra-murgi,within-nubra,Murgi,1,,,,,,3754,4878,,,,,4654,6048,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 325"
+within-nubra-north-pullu,within-nubra,North Pullu,1,,,,,,3101,4030,,,,,3843,4997,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 326"
+within-nubra-panamik,within-nubra,Panamik,1,,,,,,2904,3775,,,,,3600,5010,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 327"
+within-nubra-partapur,within-nubra,Partapur,1,,,,,,870,1132,,,,,999,1401,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 328"
+within-nubra-rongdo,within-nubra,Rongdo,1,,,,,,1545,2007,,,,,1915,2489,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 329"
+within-nubra-sasoma,within-nubra,Sasoma,1,,,,,,3735,4854,,,,,4432,5663,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 332"
+within-nubra-skampuk,within-nubra,Skampuk,1,,,,,,972,1257,,,,,1204,1559,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 331"
+within-nubra-skuru,within-nubra,Skuru,1,,,,,,1739,2260,,,,,2155,2801,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 330"
+within-nubra-sumoor,within-nubra,Sumoor,1,,,,,,1697,2205,,,,,2105,2735,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 333"
+within-nubra-sunudo,within-nubra,Sunudo,1,,,,,,3044,3957,,,,,3772,4905,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 334"
+within-nubra-taksha,within-nubra,Taksha,1,,,,,,3074,4217,,,,,3810,5228,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 335"
+within-nubra-tangyar,within-nubra,Tangyar,1,,,,,,3057,3980,,,,,3789,4932,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 336"
+within-nubra-terchey,within-nubra,Terchey,1,,,,,,1637,2126,,,,,2028,2636,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 337"
+within-nubra-thoise,within-nubra,Thoise,1,,,,,,1452,1888,,,,,1798,2340,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 338"
+within-nubra-tigger,within-nubra,Tigger,1,,,,,,1841,2394,,,,,,,"taxi_card_2025_26 p20-21 (from Diskit, Innova column)"
+within-nubra-tirith,within-nubra,Tirith,1,,,,,,1014,1318,,,,,1256,1302,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 339"
+within-nubra-tongstot,within-nubra,Tongstot,1,,,,,,4462,5798,,,,,5348,6818,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 348"
+within-nubra-tsati,within-nubra,Tsati,1,,,,,,1207,1567,,,,,1495,1943,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 341"
+within-nubra-turtuk,within-nubra,Turtuk,1,,,,,,4203,5466,,,,,4738,6127,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 349"
+within-nubra-tyakshi,within-nubra,Tyakshi,1,,,,,,4379,5708,,,,,5454,7076,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 342"
+within-nubra-udmaroo-bridge,within-nubra,Udmaroo Bridge,1,,,,,,1841,2394,,,,,2284,2967,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 343"
+within-nubra-waris,within-nubra,Waris,1,,,,,,3888,5055,,,,,4820,6267,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 344"
+within-nubra-warshi,within-nubra,Warshi,1,,,,,,4117,5489,,,,,4969,6478,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 347"
+within-nubra-yarmagonbo,within-nubra,Yarmagonbo,1,,,,,,5455,7071,,,,,6762,8766,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 345"
+within-nubra-youlkham,within-nubra,Youlkham,1,,,,,,2270,2951,,,,,2814,3659,"taxi_card_2025_26 p20-21 (from Diskit, Innova column); maxicab_12_seater_2025_26 sno 346"
+sham-alchi,sham,Alchi,1,,,,,,,,,,,,3681,4784,maxicab_12_seater_2025_26 sno 1
+sham-achinathang,sham,Achinathang,1,,,,,,,,,,,,8557,10674,maxicab_12_seater_2025_26 sno 2
+sham-basgo,sham,Basgo,1,,,,,,,,,,,,2266,2943,maxicab_12_seater_2025_26 sno 3
+sham-batalik-1-2-days,sham,Batalik 1/2 days,2,,,,,,,,,,,,10899,14166,maxicab_12_seater_2025_26 sno 4
+sham-bhema,sham,Bhema,1,,,,,,,,,,,,8426,11931,maxicab_12_seater_2025_26 sno 5
+sham-bodh-kharbu,sham,Bodh Kharbu,1,,,,,,,,,,,,9688,11565,maxicab_12_seater_2025_26 sno 6
+sham-chilling,sham,Chilling,1,,,,,,,,,,,,4888,5809,maxicab_12_seater_2025_26 sno 7
+sham-chilling-allam,sham,Chilling Allam,1,,,,,,,,,,,,5350,7088,maxicab_12_seater_2025_26 sno 8
+sham-chilling-shinrakyokma,sham,Chilling-Shinrakyokma,1,,,,,,,,,,,,7112,7705,maxicab_12_seater_2025_26 sno 9
+sham-chilling-bakula-cave,sham,Chilling Bakula Cave,1,,,,,,,,,,,,7578,8849,maxicab_12_seater_2025_26 sno 10
+sham-chilling-trolli,sham,Chilling Trolli,1,,,,,,,,,,,,6000,6750,maxicab_12_seater_2025_26 sno 11
+sham-darchik-1-2-days,sham,Darchik 1/2 days,2,,,,,,,,,,,,10603,13787,maxicab_12_seater_2025_26 sno 12
+sham-dha,sham,Dha,1,,,,,,,,,,,,9854,12813,maxicab_12_seater_2025_26 sno 13
+sham-dhomkhar,sham,Dhomkhar,1,,,,,,,,,,,,6150,8198,maxicab_12_seater_2025_26 sno 14
+sham-domkhar-burma,sham,Domkhar Burma,1,,,,,,,,,,,,7187,8518,maxicab_12_seater_2025_26 sno 15
+sham-fanjil-wanla,sham,Fanjil Wanla,1,,,,,,,,,,,,8523,11078,maxicab_12_seater_2025_26 sno 16
+sham-fotoksar-1-2-days,sham,Fotoksar 1/2 days,2,,,,,,,,,,,,11492,14941,maxicab_12_seater_2025_26 sno 17
+sham-gaira,sham,Gaira,1,,,,,,,,,,,,4417,5267,maxicab_12_seater_2025_26 sno 18
+sham-hanu-yokma,sham,Hanu Yokma,1,,,,,,,,,,,,8887,11110,maxicab_12_seater_2025_26 sno 19
+sham-hanupatta-wanla,sham,Hanupatta Wanla,1,,,,,,,,,,,,8906,11844,maxicab_12_seater_2025_26 sno 20
+sham-hemis-chu,sham,Hemis Chu,1,,,,,,,,,,,,5394,6440,maxicab_12_seater_2025_26 sno 21
+sham-hinju-wanla,sham,Hinju Wanla,1,,,,,,,,,,,,9496,11288,maxicab_12_seater_2025_26 sno 22
+sham-hemis-shukpachan,sham,Hemis Shukpachan,1,,,,,,,,,,,,5459,6519,maxicab_12_seater_2025_26 sno 23
+sham-palam,sham,Palam,1,,,,,,,,,,,,844,1097,maxicab_12_seater_2025_26 sno 47
+sham-sangam-to-bunji-jumping,sham,Sangam to Bunji Jumping,1,,,,,,,,,,,,,770,maxicab_12_seater_2025_26 sno 52
+sham-sangam-to-scorpochey,sham,Sangam to Scorpochey,1,,,,,,,,,,,,,1232,maxicab_12_seater_2025_26 sno 53
+sham-sangam-to-tsogsti,sham,Sangam to Tsogsti,1,,,,,,,,,,,,,616,maxicab_12_seater_2025_26 sno 54
+sham-sightseeing-alchi-likir-basgo-lamayuru-2-days,sham-sightseeing,"Alchi, Likir, Basgo, Lamayuru 2 days",2,,,,,,,,,,,,,13970,maxicab_12_seater_2025_26 sno 79
+sham-sightseeing-lamayuru-wanla-alchi-likir-1-day,sham-sightseeing,"Lamayuru, Wanla, Alchi, Likir 1 day",1,,,,,,,,,,,,,11581,maxicab_12_seater_2025_26 sno 89
+around-leh-saboo-ayu,around-leh,Saboo Ayu,1,,,,,,,,,,,,484,545,maxicab_12_seater_2025_26 sno 104
+around-leh-saboo-phu,around-leh,Saboo Phu,1,,,,,,,,,,,,1336,1738,maxicab_12_seater_2025_26 sno 105
+leh-sightseeing-spituk-phyang-secmol,leh-sightseeing,"Spituk, Phyang, Secmol",1,,,,,,,,,,,,,3119,maxicab_12_seater_2025_26 sno 114
+leh-sightseeing-shey-thiksay-hemis-stok-matho,leh-sightseeing,"Shey, Thiksay, Hemis, Stok, Matho",1,,,,,,,,,,,,,5072,maxicab_12_seater_2025_26 sno 142
+eastern-ladakh-pangong-tsagala-tsomoriri-tsokar-manali-drop-4-days,eastern-ladakh,"Pangong, Tsagala, Tsomoriri, Tsokar, Manali Drop 4 days",4,,,,,,,,,,,,57279,,maxicab_12_seater_2025_26 sno 173
+eastern-ladakh-pangong-tsagala-tsomoriri-tsokar-taglangla-in-3-days,eastern-ladakh,"Pangong, Tsagala, Tsomoriri, Tsokar, Taglangla in 3 days",3,,,,,,,,,,,,,36897,maxicab_12_seater_2025_26 sno 174
+eastern-ladakh-pangong-tsomoriri-via-tsagala-dipring-drop-3-days,eastern-ladakh,"Pangong, Tsomoriri via Tsagala, Dipring Drop 3 days",3,,,,,,,,,,,,,29315,maxicab_12_seater_2025_26 sno 179
+eastern-ladakh-phukste,eastern-ladakh,Phukste,1,,,,,,,,,,,,3947,5331,maxicab_12_seater_2025_26 sno 189
+eastern-ladakh-pangong-via-changla-diskit-hunder-back-via-shyok-and-changla-in-3,eastern-ladakh,"Pangong via Changla, Diskit, Hunder Back via Shyok And Changla in 3 days",3,,,,,,,,,,,,,34749,maxicab_12_seater_2025_26 sno 190
+eastern-ladakh-pangong-hanlay-via-tsagala-back-via-chumathang-in-3-days,eastern-ladakh,"Pangong, Hanlay via Tsagala Back via Chumathang in 3 days",3,,,,,,,,,,,,,35258,maxicab_12_seater_2025_26 sno 191
+leh-manali-tsokar-dhad-via-tanglangla-1-2-days,leh-manali,"Tsokar , Dhad via Tanglangla 1/2 days",2,,,,,,,,,,,,11735,15246,maxicab_12_seater_2025_26 sno 218
+leh-manali-manali-tsokar-tsomoriri-pangong-via-tsagala-diskit-hundur-turtuk-via,leh-manali,"Manali, Tsokar, Tsomoriri, Pangong, via Tsagala, Diskit, Hundur, Turtuk via Shyouk, Leh 6 days",6,,,,,,,,,,,,,88015,maxicab_12_seater_2025_26 sno 219
+leh-manali-tsomoriri-via-tanglangla-and-back-2-days,leh-manali,Tsomoriri via Tanglangla And Back 2 days,2,,,,,,,,,,,,,23892,maxicab_12_seater_2025_26 sno 227
+leh-manali-hanley-tsomoriri-tanglangla-3-days,leh-manali,"Hanley, Tsomoriri, Tanglangla 3 days",3,,,,,,,,,,,,,35552,maxicab_12_seater_2025_26 sno 228
+nubra-base-camp-2-days,nubra,Base Camp 2 days,2,,,,,,,,,,,,16069,21651,maxicab_12_seater_2025_26 sno 229
+nubra-burma-in-2-days,nubra,Burma in 2 days,2,,,,,,,,,,,,14527,18555,maxicab_12_seater_2025_26 sno 230
+nubra-kyagar,nubra,Kyagar,1,,,,,,,,,,,,8996,11698,maxicab_12_seater_2025_26 sno 248
+nubra-deskit-hundur-patsathang-2-days,nubra,"Deskit, Hundur, Patsathang 2 days",2,,,,,,,,,,,,,16642,maxicab_12_seater_2025_26 sno 252
+nubra-deskit-hunder-pangong-via-shayok-4-days,nubra,"Deskit, Hunder, Pangong via Shayok 4 days",4,,,,,,,,,,,,,33990,maxicab_12_seater_2025_26 sno 262
+nubra-t-mode-to-sumoor,nubra,T Mode to Sumoor,1,,,,,,,,,,,,,1540,maxicab_12_seater_2025_26 sno 263
+nubra-t-mode-to-panamik,nubra,T Mode to Panamik,1,,,,,,,,,,,,,3080,maxicab_12_seater_2025_26 sno 264
+nubra-hunder-to-diskit-monastery,nubra,Hunder to Diskit Monastery,1,,,,,,,,,,,,,880,maxicab_12_seater_2025_26 sno 265
+nubra-via-warila-to-pangong,nubra,Via Warila to Pangong,1,,,,,,,,,,,,,5532,maxicab_12_seater_2025_26 sno 266
+nubra-via-warila-to-leh,nubra,Via Warila to Leh,1,,,,,,,,,,,,,3480,maxicab_12_seater_2025_26 sno 267
+nubra-via-leh-to-nubra-pangong,nubra,"Via Leh to Nubra, Pangong",1,,,,,,,,,,,,,3200,maxicab_12_seater_2025_26 sno 268
+nubra-via-tsagala-to-leh,nubra,Via Tsagala to Leh,1,,,,,,,,,,,,,10105,maxicab_12_seater_2025_26 sno 269
+nubra-via-yayatso-to-leh,nubra,Via Yayatso to Leh,1,,,,,,,,,,,,,8289,maxicab_12_seater_2025_26 sno 270
+nubra-deskit-hundur-pangong-via-shayok-tsomoriri-tsagala-back-via-tanglangla-4,nubra,"Deskit, Hundur, Pangong via Shayok Tsomoriri, Tsagala Back via Tanglangla 4 days",4,,,,,,,,,,,,,46189,maxicab_12_seater_2025_26 sno 274
+nubra-deskit-hundur-pangong-via-shayok-hanlay-tsagala-back-via-tanglangla-4-days,nubra,"Deskit, Hundur, Pangong via Shayok Hanlay, Tsagala Back via Tanglangla 4 days",4,,,,,,,,,,,,,45967,maxicab_12_seater_2025_26 sno 275
+nubra-deskit-hunder-back-via-warila-in-2-days,nubra,Deskit Hunder Back via Warila in 2 days,2,,,,,,,,,,,,,18058,maxicab_12_seater_2025_26 sno 277
+add-ons-include-umlungla-from-hanley-in-above-trip,add-ons,Include Umlungla From Hanley in Above Trip,1,add,,,,,,,,,,,,7700,maxicab_12_seater_2025_26 sno 280
+add-ons-coming-back-from-chumathang-tanglangla-will-deduct,add-ons,Coming Back From Chumathang Tanglangla Will Deduct,1,deduct,,,,,,,,,,,,1116,maxicab_12_seater_2025_26 sno 281
+multi-day-circuits-deskit-hundur-sumoor-panamik-turtuk-zero-point-base-camp,multi-day-circuits,"Deskit, Hundur, Sumoor, Panamik, Turtuk, Zero Point, Base Camp Pangong via Shayok Tsomoriri, via Tsagala Back via Tanglangla 5 days",5,,,,,,,,,,,,,65503,maxicab_12_seater_2025_26 sno 301
+within-nubra-kyagar,within-nubra,Kyagar,1,,,,,,,,,,,,2284,2967,maxicab_12_seater_2025_26 sno 340

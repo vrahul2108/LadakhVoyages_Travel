@@ -1,0 +1,704 @@
+{
+  "_about": "The 5 packages from the Gonay Travels Ladakh Tour Catalogue. 'transport' lists the rate-card lines (route codes from routes_rates.csv) that make up the vehicle cost of each package: price per vehicle = SUM(sign * quantity * price of trip_type). Edit this file and re-run `python -m app.seed` to change a package.",
+  "packages": [
+    {
+      "code": "classic-leh-nubra-pangong",
+      "name": "Classic Leh - Nubra - Pangong Tour",
+      "nights": 5,
+      "days": 6,
+      "tagline": "Ideal for first-time visitors",
+      "start_point": "Leh",
+      "end_point": "Leh",
+      "highlights": [
+        "Leh Palace",
+        "Shanti Stupa",
+        "Thiksey Monastery",
+        "Khardung La",
+        "Nubra Valley",
+        "Hunder Sand Dunes",
+        "Shyok River",
+        "Pangong Lake"
+      ],
+      "notes": [],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Arrival in Leh",
+          "overnight": "Leh",
+          "activities": [
+            "Arrival at Kushok Bakula Rimpochee Airport, Leh.",
+            "Pickup and transfer to the hotel; welcome drink and check-in.",
+            "Complete rest for acclimatization."
+          ]
+        },
+        {
+          "day": 2,
+          "title": "Leh Acclimatization",
+          "overnight": "Leh",
+          "activities": [
+            "Full day for acclimatization.",
+            "Relax at the hotel; short walks around Leh town only if feeling well."
+          ]
+        },
+        {
+          "day": 3,
+          "title": "Leh Local Sightseeing",
+          "overnight": "Leh",
+          "activities": [
+            "Visit Shanti Stupa for panoramic views of Leh.",
+            "Explore historic Leh Palace and Hall of Fame Museum.",
+            "Visit Thiksey Monastery and Shey Palace."
+          ]
+        },
+        {
+          "day": 4,
+          "title": "Leh - Khardung La - Nubra Valley",
+          "overnight": "Nubra",
+          "activities": [
+            "Drive over the famous Khardung La Pass.",
+            "Visit Diskit Monastery and the Maitreya Buddha statue.",
+            "Explore Hunder sand dunes; optional double-humped Bactrian camel ride."
+          ]
+        },
+        {
+          "day": 5,
+          "title": "Nubra - Shyok - Pangong Lake",
+          "overnight": "Pangong",
+          "activities": [
+            "Drive through the scenic Shyok River route.",
+            "Arrive at Pangong Tso and enjoy lakeside views and photography."
+          ]
+        },
+        {
+          "day": 6,
+          "title": "Pangong - Chang La - Leh Departure",
+          "overnight": null,
+          "activities": [
+            "Enjoy morning views of Pangong Lake.",
+            "Drive via Chang La towards Leh and transfer to the airport for onward journey."
+          ]
+        }
+      ],
+      "transport": [
+        {
+          "route": "airport-transfers-airport-to-around-leh-within-7-km",
+          "trip_type": "drop",
+          "day": 1,
+          "note": "Airport pickup on arrival"
+        },
+        {
+          "route": "leh-sightseeing-shanti-stupa-hall-of-fame-market",
+          "trip_type": "return",
+          "day": 3,
+          "note": "Shanti Stupa, Leh Palace area, Hall of Fame"
+        },
+        {
+          "route": "leh-sightseeing-shey-thiksay",
+          "trip_type": "return",
+          "day": 3,
+          "note": "Shey Palace and Thiksey Monastery"
+        },
+        {
+          "route": "nubra-sightseeing-diskit-hunder-pangong-via-shyok-in-3-days",
+          "trip_type": "return",
+          "day": 4,
+          "note": "Leh - Nubra - Pangong - Leh (3 days)"
+        },
+        {
+          "route": "airport-transfers-airport-to-around-leh-within-7-km",
+          "trip_type": "drop",
+          "day": 6,
+          "note": "Airport drop on departure"
+        }
+      ],
+      "images": [
+        "/images/pangong-lake.jpg",
+        "/images/nubra-valley.jpg",
+        "/images/khardung-la.jpg",
+        "/images/leh-palace.jpg"
+      ]
+    },
+    {
+      "code": "grand-ladakh-explorer-hanle-tso-moriri",
+      "name": "Grand Ladakh Explorer - Hanle - Tso Moriri",
+      "nights": 7,
+      "days": 8,
+      "tagline": "Remote landscapes and high-altitude lakes",
+      "start_point": "Leh",
+      "end_point": "Leh",
+      "highlights": [
+        "Nubra Valley",
+        "Khardung La",
+        "Pangong Tso",
+        "Chushul",
+        "Hanle",
+        "Changthang plateau",
+        "Tso Moriri",
+        "Chumathang"
+      ],
+      "notes": [
+        "Chushul and Hanle need confirmation of route access and permissions before travel."
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Arrival in Leh",
+          "overnight": "Leh",
+          "activities": [
+            "Airport pickup and hotel transfer.",
+            "Complete rest for acclimatization."
+          ]
+        },
+        {
+          "day": 2,
+          "title": "Leh Acclimatization",
+          "overnight": "Leh",
+          "activities": [
+            "Full day rest and acclimatization."
+          ]
+        },
+        {
+          "day": 3,
+          "title": "Leh Local Sightseeing",
+          "overnight": "Leh",
+          "activities": [
+            "Visit Shanti Stupa, Leh Palace and Hall of Fame.",
+            "Explore Thiksey Monastery and Shey Palace."
+          ]
+        },
+        {
+          "day": 4,
+          "title": "Leh - Khardung La - Nubra",
+          "overnight": "Nubra",
+          "activities": [
+            "Cross Khardung La Pass.",
+            "Visit Diskit Monastery and Hunder Sand Dunes; optional camel safari."
+          ]
+        },
+        {
+          "day": 5,
+          "title": "Nubra - Shyok - Pangong",
+          "overnight": "Pangong",
+          "activities": [
+            "Drive via the Shyok route.",
+            "Explore Pangong Lake and enjoy the mountain scenery."
+          ]
+        },
+        {
+          "day": 6,
+          "title": "Pangong - Chushul - Hanle",
+          "overnight": "Hanle",
+          "activities": [
+            "Enjoy sunrise at Pangong.",
+            "Drive through the Changthang region via Chushul, subject to route access and permissions.",
+            "Explore Hanle village and the observatory/dark-sky region, subject to access."
+          ]
+        },
+        {
+          "day": 7,
+          "title": "Hanle - Tso Moriri - Leh",
+          "overnight": "Leh",
+          "activities": [
+            "Drive across the Changthang plateau to Tso Moriri.",
+            "Visit Korzok village and continue towards Leh via Chumathang, subject to road conditions and travel time."
+          ]
+        },
+        {
+          "day": 8,
+          "title": "Departure from Leh",
+          "overnight": null,
+          "activities": [
+            "Breakfast and airport transfer. Tour concludes."
+          ]
+        }
+      ],
+      "transport": [
+        {
+          "route": "airport-transfers-airport-to-around-leh-within-7-km",
+          "trip_type": "drop",
+          "day": 1,
+          "note": "Airport pickup on arrival"
+        },
+        {
+          "route": "leh-sightseeing-shanti-stupa-hall-of-fame-market",
+          "trip_type": "return",
+          "day": 3,
+          "note": "Shanti Stupa, Leh Palace area, Hall of Fame"
+        },
+        {
+          "route": "leh-sightseeing-shey-thiksay",
+          "trip_type": "return",
+          "day": 3,
+          "note": "Shey Palace and Thiksey Monastery"
+        },
+        {
+          "route": "multi-day-circuits-diskit-hunder-turtuk-pangong-via-shyok-tsomoriri-via-tsaga-la",
+          "trip_type": "return",
+          "day": 4,
+          "note": "Nubra - Pangong - Tso Moriri circuit (rate card 'Code 1')"
+        },
+        {
+          "route": "add-ons-include-hanle-in-code-1-2-trip",
+          "trip_type": "return",
+          "day": 6,
+          "note": "Add Hanle to the circuit"
+        },
+        {
+          "route": "add-ons-exclude-turtuk-from-code-1-2-trip-deduct",
+          "trip_type": "return",
+          "day": 4,
+          "sign": -1,
+          "note": "Turtuk is not part of this itinerary (deduction)"
+        },
+        {
+          "route": "airport-transfers-airport-to-around-leh-within-7-km",
+          "trip_type": "drop",
+          "day": 8,
+          "note": "Airport drop on departure"
+        }
+      ],
+      "images": [
+        "/images/hero-ladakh.jpg",
+        "/images/pangong-lake.jpg",
+        "/images/nubra-valley.jpg",
+        "/images/khardung-la.jpg"
+      ]
+    },
+    {
+      "code": "sham-valley-alchi-lamayuru",
+      "name": "Sham Valley - Alchi - Lamayuru Tour",
+      "nights": 4,
+      "days": 5,
+      "tagline": "Culture, monasteries and heritage",
+      "start_point": "Leh",
+      "end_point": "Leh",
+      "highlights": [
+        "Leh Palace",
+        "Shanti Stupa",
+        "Thiksey Monastery",
+        "Magnetic Hill",
+        "Sangam",
+        "Alchi Monastery",
+        "Likir Monastery",
+        "Lamayuru Moonland"
+      ],
+      "notes": [],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Arrival in Leh",
+          "overnight": "Leh",
+          "activities": [
+            "Airport pickup, hotel transfer and complete rest for acclimatization."
+          ]
+        },
+        {
+          "day": 2,
+          "title": "Leh Acclimatization",
+          "overnight": "Leh",
+          "activities": [
+            "Full day rest; relax and enjoy Leh town."
+          ]
+        },
+        {
+          "day": 3,
+          "title": "Leh Local Sightseeing",
+          "overnight": "Leh",
+          "activities": [
+            "Visit Shanti Stupa and Leh Palace.",
+            "Explore Hall of Fame, Thiksey Monastery and Shey Palace."
+          ]
+        },
+        {
+          "day": 4,
+          "title": "Leh - Magnetic Hill - Sangam - Alchi - Lamayuru - Leh",
+          "overnight": "Leh",
+          "activities": [
+            "Visit Gurudwara Pathar Sahib and Magnetic Hill.",
+            "Stop at the Indus-Zanskar River Sangam.",
+            "Visit Alchi Monastery and, time permitting, Likir Monastery.",
+            "Continue to Lamayuru, explore Moonland and visit Lamayuru Monastery. Return to Leh."
+          ]
+        },
+        {
+          "day": 5,
+          "title": "Departure",
+          "overnight": null,
+          "activities": [
+            "Breakfast and airport drop."
+          ]
+        }
+      ],
+      "transport": [
+        {
+          "route": "airport-transfers-airport-to-around-leh-within-7-km",
+          "trip_type": "drop",
+          "day": 1,
+          "note": "Airport pickup on arrival"
+        },
+        {
+          "route": "leh-sightseeing-shanti-stupa-hall-of-fame-market",
+          "trip_type": "return",
+          "day": 3,
+          "note": "Shanti Stupa, Leh Palace area, Hall of Fame"
+        },
+        {
+          "route": "leh-sightseeing-shey-thiksay",
+          "trip_type": "return",
+          "day": 3,
+          "note": "Shey Palace and Thiksey Monastery"
+        },
+        {
+          "route": "sham-sightseeing-alchi-lamayuru-likir-in-1-day",
+          "trip_type": "return",
+          "day": 4,
+          "note": "Alchi - Likir - Lamayuru day trip (Pathar Sahib, Magnetic Hill, Sangam on the way)"
+        },
+        {
+          "route": "airport-transfers-airport-to-around-leh-within-7-km",
+          "trip_type": "drop",
+          "day": 5,
+          "note": "Airport drop on departure"
+        }
+      ],
+      "images": [
+        "/images/leh-palace.jpg",
+        "/images/zanskar-valley.jpg",
+        "/images/hero-ladakh.jpg"
+      ]
+    },
+    {
+      "code": "srinagar-kargil-leh-nubra-pangong",
+      "name": "Srinagar - Kargil - Leh - Nubra - Pangong",
+      "nights": 7,
+      "days": 8,
+      "tagline": "Scenic Kashmir-to-Ladakh road journey",
+      "start_point": "Srinagar",
+      "end_point": "Leh",
+      "highlights": [
+        "Srinagar",
+        "Sonamarg",
+        "Zoji La",
+        "Drass",
+        "Kargil War Memorial",
+        "Lamayuru",
+        "Leh",
+        "Nubra Valley",
+        "Pangong Lake"
+      ],
+      "notes": [
+        "Srinagar airport pickup and Srinagar local sightseeing (Day 1) are not on the Leh rate cards and are quoted separately.",
+        "Srinagar to Leh (Days 2-3) is priced with the rate card line 'Srinagar in 2 days' (one way / drop)."
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Arrival in Srinagar",
+          "overnight": "Srinagar",
+          "activities": [
+            "Arrival at Srinagar Airport, pickup and hotel transfer.",
+            "Explore Dal Lake and the local market, time permitting."
+          ]
+        },
+        {
+          "day": 2,
+          "title": "Srinagar - Sonamarg - Kargil",
+          "overnight": "Kargil",
+          "activities": [
+            "Drive through the Kashmir Valley and visit Sonamarg.",
+            "Cross Zoji La and enjoy views of Drass Valley."
+          ]
+        },
+        {
+          "day": 3,
+          "title": "Kargil - Drass - Lamayuru - Leh",
+          "overnight": "Leh",
+          "activities": [
+            "Visit Kargil War Memorial at Drass.",
+            "Enjoy mountain landscapes and visit Lamayuru Monastery and Moonland.",
+            "Continue to Leh."
+          ]
+        },
+        {
+          "day": 4,
+          "title": "Leh Acclimatization",
+          "overnight": "Leh",
+          "activities": [
+            "Complete rest for acclimatization."
+          ]
+        },
+        {
+          "day": 5,
+          "title": "Leh Local Sightseeing",
+          "overnight": "Leh",
+          "activities": [
+            "Visit Shanti Stupa, Leh Palace and Hall of Fame.",
+            "Explore Thiksey Monastery and Shey Palace."
+          ]
+        },
+        {
+          "day": 6,
+          "title": "Leh - Khardung La - Nubra",
+          "overnight": "Nubra",
+          "activities": [
+            "Cross Khardung La Pass.",
+            "Visit Diskit Monastery and Hunder Sand Dunes; optional camel safari."
+          ]
+        },
+        {
+          "day": 7,
+          "title": "Nubra - Shyok - Pangong - Leh",
+          "overnight": "Leh",
+          "activities": [
+            "Drive via the Shyok route and explore Pangong Lake.",
+            "Return to Leh via Chang La, subject to road conditions and travel time."
+          ]
+        },
+        {
+          "day": 8,
+          "title": "Departure from Leh",
+          "overnight": null,
+          "activities": [
+            "Airport drop and tour conclusion."
+          ]
+        }
+      ],
+      "transport": [
+        {
+          "route": "leh-srinagar-srinagar-in-2-days",
+          "trip_type": "drop",
+          "day": 2,
+          "note": "Srinagar - Kargil - Leh road journey (2 days, one way)"
+        },
+        {
+          "route": "leh-sightseeing-shanti-stupa-hall-of-fame-market",
+          "trip_type": "return",
+          "day": 5,
+          "note": "Shanti Stupa, Leh Palace area, Hall of Fame"
+        },
+        {
+          "route": "leh-sightseeing-shey-thiksay",
+          "trip_type": "return",
+          "day": 5,
+          "note": "Shey Palace and Thiksey Monastery"
+        },
+        {
+          "route": "nubra-sightseeing-diskit-hunder-pangong-via-shyok-in-2-days",
+          "trip_type": "return",
+          "day": 6,
+          "note": "Leh - Nubra - Pangong - Leh (2 days)"
+        },
+        {
+          "route": "airport-transfers-airport-to-around-leh-within-7-km",
+          "trip_type": "drop",
+          "day": 8,
+          "note": "Airport drop on departure"
+        }
+      ],
+      "images": [
+        "/images/zanskar-valley.jpg",
+        "/images/khardung-la.jpg",
+        "/images/nubra-valley.jpg",
+        "/images/pangong-lake.jpg"
+      ]
+    },
+    {
+      "code": "grand-manali-leh-nubra-pangong-road-trip",
+      "name": "Grand Manali - Leh - Nubra - Pangong Road Trip",
+      "nights": 12,
+      "days": 13,
+      "tagline": "Ultimate Himalayan road trip",
+      "start_point": "Manali",
+      "end_point": "Leh",
+      "highlights": [
+        "Manali",
+        "Atal Tunnel",
+        "Jispa",
+        "Baralacha La",
+        "Sarchu",
+        "Tanglang La",
+        "Leh",
+        "Khardung La",
+        "Nubra",
+        "Turtuk",
+        "Pangong",
+        "Chang La",
+        "Tso Moriri",
+        "Sham Valley"
+      ],
+      "notes": [
+        "Manali arrival and Manali local sightseeing (Day 1) are not on the Leh rate cards and are quoted separately.",
+        "Manali to Leh (Days 2-3) is priced with the rate card line 'Manali in 2 days' (one way / drop).",
+        "The Manali-Leh highway is seasonal; confirm route and overnight stops against current road conditions."
+      ],
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Arrival in Manali",
+          "overnight": "Manali",
+          "activities": [
+            "Arrival and hotel check-in.",
+            "Explore Mall Road and nearby attractions."
+          ]
+        },
+        {
+          "day": 2,
+          "title": "Manali - Jispa",
+          "overnight": "Jispa",
+          "activities": [
+            "Drive through the Atal Tunnel and Lahaul Valley.",
+            "Visit Keylong and continue to Jispa."
+          ]
+        },
+        {
+          "day": 3,
+          "title": "Jispa - Sarchu - Leh",
+          "overnight": "Leh",
+          "activities": [
+            "Cross Baralacha La and enjoy the landscapes of Sarchu.",
+            "Continue via Nakee La, Lachulung La and Tanglang La towards Leh, subject to road and weather conditions."
+          ]
+        },
+        {
+          "day": 4,
+          "title": "Leh Acclimatization",
+          "overnight": "Leh",
+          "activities": [
+            "Complete rest."
+          ]
+        },
+        {
+          "day": 5,
+          "title": "Leh Local Sightseeing",
+          "overnight": "Leh",
+          "activities": [
+            "Visit Shanti Stupa, Leh Palace and Hall of Fame.",
+            "Explore Thiksey Monastery and Shey Palace."
+          ]
+        },
+        {
+          "day": 6,
+          "title": "Leh - Khardung La - Nubra",
+          "overnight": "Nubra",
+          "activities": [
+            "Cross Khardung La Pass.",
+            "Visit Diskit Monastery and Hunder Sand Dunes; optional camel safari."
+          ]
+        },
+        {
+          "day": 7,
+          "title": "Nubra - Turtuk - Nubra",
+          "overnight": "Nubra",
+          "activities": [
+            "Drive to Turtuk, a beautiful Balti village near the northern frontier.",
+            "Explore traditional village life and mountain scenery. Return to Nubra."
+          ]
+        },
+        {
+          "day": 8,
+          "title": "Nubra - Shyok - Pangong",
+          "overnight": "Pangong",
+          "activities": [
+            "Drive via the Shyok route.",
+            "Explore Pangong Lake."
+          ]
+        },
+        {
+          "day": 9,
+          "title": "Pangong - Chang La - Leh",
+          "overnight": "Leh",
+          "activities": [
+            "Enjoy sunrise at Pangong.",
+            "Cross Chang La and return to Leh."
+          ]
+        },
+        {
+          "day": 10,
+          "title": "Leh - Tso Moriri",
+          "overnight": "Tso Moriri",
+          "activities": [
+            "Drive towards Changthang and enjoy the landscapes around Chumathang.",
+            "Explore Tso Moriri and Korzok village."
+          ]
+        },
+        {
+          "day": 11,
+          "title": "Tso Moriri - Leh",
+          "overnight": "Leh",
+          "activities": [
+            "Enjoy morning lake views.",
+            "Return to Leh via Chumathang, subject to road conditions."
+          ]
+        },
+        {
+          "day": 12,
+          "title": "Sham Valley Excursion",
+          "overnight": "Leh",
+          "activities": [
+            "Visit Gurudwara Pathar Sahib, Magnetic Hill and Indus-Zanskar Sangam.",
+            "Visit Alchi Monastery, time permitting. Return to Leh."
+          ]
+        },
+        {
+          "day": 13,
+          "title": "Departure from Leh",
+          "overnight": null,
+          "activities": [
+            "Breakfast and airport transfer. End of the Himalayan journey."
+          ]
+        }
+      ],
+      "transport": [
+        {
+          "route": "leh-manali-manali-in-2-days",
+          "trip_type": "drop",
+          "day": 2,
+          "note": "Manali - Jispa - Sarchu - Leh road journey (2 days, one way)"
+        },
+        {
+          "route": "leh-sightseeing-shanti-stupa-hall-of-fame-market",
+          "trip_type": "return",
+          "day": 5,
+          "note": "Shanti Stupa, Leh Palace area, Hall of Fame"
+        },
+        {
+          "route": "leh-sightseeing-shey-thiksay",
+          "trip_type": "return",
+          "day": 5,
+          "note": "Shey Palace and Thiksey Monastery"
+        },
+        {
+          "route": "nubra-sightseeing-diskit-hunder-turtuk-pangong-via-shyok-in-4-days",
+          "trip_type": "return",
+          "day": 6,
+          "note": "Leh - Nubra - Turtuk - Pangong - Leh (4 days)"
+        },
+        {
+          "route": "eastern-ladakh-sightseeing-nyoma-loma-bend-tsomoriri-via-mahay-bridge-in-1-2",
+          "trip_type": "return",
+          "day": 10,
+          "note": "Leh - Tso Moriri - Leh via Chumathang / Mahe Bridge (2 days)"
+        },
+        {
+          "route": "sham-sightseeing-hall-of-fame-magnetic-hill-pathar-sahib-sangam-spituk-alchi",
+          "trip_type": "return",
+          "day": 12,
+          "note": "Pathar Sahib, Magnetic Hill, Sangam, Alchi"
+        },
+        {
+          "route": "airport-transfers-airport-to-around-leh-within-7-km",
+          "trip_type": "drop",
+          "day": 13,
+          "note": "Airport drop on departure"
+        }
+      ],
+      "images": [
+        "/images/hero-ladakh.jpg",
+        "/images/khardung-la.jpg",
+        "/images/nubra-valley.jpg",
+        "/images/pangong-lake.jpg",
+        "/images/zanskar-valley.jpg"
+      ]
+    }
+  ]
+}
